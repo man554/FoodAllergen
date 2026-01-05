@@ -1,0 +1,201 @@
+﻿id,name,ingredients,link,allergensraw,allergensmapped
+1,Nutella,"sugar, palm oil, hazelnuts, skimmed milk powder, fat reduced cocoa, emulsifier lecithins soya, vanillin",https://world.openfoodfacts.org/product/3017620422003,"hazelnuts, milk, soya","milk, tree nut, soy"
+2,Oreo Cookies,"wheat flour, sugar, palm oil, rapeseed oil, fat reduced cocoa powder, wheat starch, glucose fructose syrup, raising agents, salt, emulsifiers, flavouring",https://world.openfoodfacts.org/product/7622300336738,"wheat, gluten, soya","wheat, soy"
+3,Heinz Tomato Ketchup,"tomatoes, spirit vinegar, sugar, salt, spice and herb extracts contains celery, spice",https://world.openfoodfacts.org/product/5449000133335,celery,
+4,Pringles Original,"dehydrated potatoes, vegetable oils sunflower, corn, rice flour, wheat starch, corn flour, emulsifier, maltodextrin, salt, colour annatta",https://world.openfoodfacts.org/product/5053990101574,wheat,wheat
+5,Skippy Peanut Butter,"roasted peanuts, sugar, hydrogenated vegetable oil cottonseed, soybean and rapeseed oil, salt",https://world.openfoodfacts.org/product/0037600106253,"peanuts, soybeans","peanut, soy"
+6,Maltesers,"sugar, skimmed milk powder, cocoa butter, glucose syrup, barley malt extract, cocoa mass, palm fat, lactose, whey powder, milk fat, emulsifiers, wheat flour",https://world.openfoodfacts.org/product/5000159461122,"milk, barley, soya, wheat","milk, soy, wheat"
+7,Jacob's Cream Crackers,"wheat flour, vegetable oil palm, salt, raising agent sodium bicarbonate, yeast",https://world.openfoodfacts.org/product/5010049000012,"wheat, gluten",wheat
+8,Nutella B-ready,"hazelnut spread with cocoa, wheat flour, bakers yeast, barley malt extract, salt, skimmed milk powder",https://world.openfoodfacts.org/product/8000500224671,"hazelnuts, milk, soya, wheat, barley","tree nut, milk, soy, wheat"
+9,KitKat 4 Finger,"sugar, wheat flour, skimmed milk powder, cocoa butter, cocoa mass, vegetable fats, butterfat, fat reduced cocoa powder, emulsifier, raising agent",https://world.openfoodfacts.org/product/7613035118554,"wheat, milk","wheat, milk"
+10,Lotus Biscoff,"wheat flour, sugar, vegetable oils, candy sugar syrup, raising agent sodium hydrogen carbonate, soya flour, salt, cinnamon",https://world.openfoodfacts.org/product/5410126116159,"wheat, soya","wheat, soy"
+11,Cadbury Dairy Milk,"milk, sugar, cocoa butter, cocoa mass, vegetable fats, emulsifiers, flavourings",https://world.openfoodfacts.org/product/7622210250667,milk,milk
+12,Ferrero Rocher,"milk chocolate, hazelnuts, sugar, palm oil, wheat flour, whey powder, fat reduced cocoa, emulsifier, raising agent, salt, vanillin",https://world.openfoodfacts.org/product/8000500003788,"milk, hazelnuts, wheat, soya","milk, tree nut, wheat, soy"
+13,Snickers,"sugar, glucose syrup, peanuts, skimmed milk powder, cocoa butter, cocoa mass, sunflower oil, lactose, milk fat, whey powder, palm fat, salt, emulsifier, egg white powder, milk protein, natural vanilla extract",https://world.openfoodfacts.org/product/5000159461122,"peanuts, milk, egg, soya","peanut, milk, egg, soy"
+14,McVitie's Digestive,"wheat flour, palm oil, wholemeal wheat flour, sugar, glucose fructose syrup, raising agents, salt",https://world.openfoodfacts.org/product/5000168205434,wheat,wheat
+15,Toblerone Milk Chocolate,"sugar, whole milk powder, cocoa butter, cocoa mass, honey, milk fat, almonds, emulsifier, egg white, flavouring",https://world.openfoodfacts.org/product/7622300000000,"milk, almonds, egg, soya","milk, tree nut, egg, soy"
+16,Kellogg's Corn Flakes,"maize, sugar, barley malt flavouring, salt",https://world.openfoodfacts.org/product/5050083332911,barley,
+17,Milka Alpine Milk,"sugar, cocoa butter, skimmed milk powder, cocoa mass, whey powder, milk fat, hazelnut paste, emulsifier",https://world.openfoodfacts.org/product/7622210452313,"milk, hazelnut, soya","milk, tree nut, soy"
+18,Walkers Cheese & Onion,"potatoes, vegetable oils sunflower, rapeseed, cheese and onion seasoning dried onion, salt, dried milk whey, lactose, sugar, flavourings, cheese powder, dried garlic, colours",https://world.openfoodfacts.org/product/5000328274719,milk,milk
+19,Doritos Tangy Cheese,"maize, vegetable oils sunflower, rapeseed, tangy cheese flavour flavourings from milk, whey powder, wheat flour, salt, sugar, potassium chloride, flavour enhancers",https://world.openfoodfacts.org/product/5000328210359,"milk, wheat","milk, wheat"
+20,M&M's Peanut,"sugar, peanuts, cocoa mass, skimmed milk powder, lactose and milk proteins, cocoa butter, palm fat, milk fat, starch, glucose syrup, shea fat, emulsifier, stabiliser, colours",https://world.openfoodfacts.org/product/4011100034440,"peanuts, milk, soya","peanut, milk, soy"
+21,Weetabix,"whole wheat, barley malt extract, sugar, salt, niacin, iron, riboflavin, thiamin, folic acid",https://world.openfoodfacts.org/product/5010029000155,"wheat, barley",wheat
+22,Maggi 2-Minute Noodles,"wheat flour, palm oil, salt, wheat gluten, potassium chloride, sodium tripolyphosphate, potassium carbonate, sodium carbonate, guar gum",https://world.openfoodfacts.org/product/8901058000101,"wheat, gluten",wheat
+23,Philadelphia Original,"full fat soft cheese, salt, stabiliser locust bean gum, citric acid",https://world.openfoodfacts.org/product/7622300000000,milk,milk
+24,Ben & Jerry's Cookie Dough,"cream, water, condensed skimmed milk, sugar, wheat flour, brown sugar, egg yolk, butter, vegetable oils, eggs, cocoa mass, molasses, cocoa butter",https://world.openfoodfacts.org/product/0076840600020,"milk, wheat, egg","milk, wheat, egg"
+25,Alpen Muesli,"whole wheat, rolled oats, raisins, sugar, skimmed milk powder, whey powder, roasted sliced hazelnuts and almonds, salt",https://world.openfoodfacts.org/product/5010029000012,"wheat, oats, milk, hazelnuts, almonds","wheat, milk, tree nut"
+26,Quaker Oat So Simple,"quaker rolled oats, stabiliser lecithins soya",https://world.openfoodfacts.org/product/5010029202511,"oats, soya",soy
+27,Lindt Excellence 70%,"cocoa mass, sugar, cocoa butter, vanilla",https://world.openfoodfacts.org/product/3046920022606,soya,soy
+28,Belvita Breakfast Biscuits,"cereals wheat flour, whole grain cereals, sugar, rapeseed oil, chocolate chips, bulking agent, raising agents, emulsifiers, magnesium carbonate, salt",https://world.openfoodfacts.org/product/7622300000000,"wheat, soya","wheat, soy"
+29,Twix,"sugar, glucose syrup, wheat flour, palm fat, cocoa butter, skimmed milk powder, cocoa mass, lactose, milk fat, whey powder, fat reduced cocoa, salt, emulsifier",https://world.openfoodfacts.org/product/5000159461122,"wheat, milk, soya","wheat, milk, soy"
+30,Kinder Surprise,"milk chocolate, skimmed milk powder, sugar, vegetable fats, concentrated butter, emulsifier, vanillin",https://world.openfoodfacts.org/product/8000500000000,"milk, soya","milk, soy, wheat"
+31,Nature Valley Oats 'n Honey,"whole grain oats, sugar, canola oil, rice flour, honey, salt, brown sugar syrup, baking soda, soy lecithin, natural flavor",https://world.openfoodfacts.org/product/0016000264700,"oats, soya",soy
+32,Bovril,"beef broth, yeast extract, salt, colour, corn starch, beef fat, flavour enhancers, flavourings contain celery, sugar, lactic acid",https://world.openfoodfacts.org/product/5000118047464,celery,
+33,Marmite,"yeast extract contains barley, wheat, oats, rye, salt, vegetable juice concentrate, vitamins, natural flavouring contains celery",https://world.openfoodfacts.org/product/5000118203471,"barley, wheat, oats, rye, celery",wheat
+34,Greggs Sausage Roll,"wheat flour, pork, vegetable oils, water, seasoning, salt, wheat starch, dextrose, spice extracts, emulsifier",https://world.openfoodfacts.org/product/5000000000000,wheat,wheat
+35,Hellmann's Real Mayonnaise,"rapeseed oil, water, pasteurized egg and egg yolk, spirit vinegar, salt, sugar, lemon juice concentrate, antioxidant, flavourings, paprika extract",https://world.openfoodfacts.org/product/8711200325431,egg,egg
+36,Colman's English Mustard,"water, mustard flour, sugar, salt, wheat flour, turmeric, citric acid, stabiliser xanthan gum",https://world.openfoodfacts.org/product/5000118035256,"mustard, wheat",wheat
+37,Warburtons Toastie,"wheat flour, water, yeast, salt, soya flour, vegetable oil, preservative, emulsifier, flour treatment agent",https://world.openfoodfacts.org/product/5010044000086,"wheat, soya","wheat, soy"
+38,Pillsbury Chocolate Chip Cookies,"enriched flour, sugar, semi sweet chocolate chips, palm oil, water, molasses, salt, eggs, baking soda",https://world.openfoodfacts.org/product/0018000001004,"wheat, milk, soya, egg","wheat, milk, soy, egg"
+39,Jif Creamy Peanut Butter,"roasted peanuts, sugar, contains or less of molasses, fully hydrogenated vegetable oils, mono and diglycerides, salt",https://world.openfoodfacts.org/product/0051500255162,peanuts,peanut
+40,Campbell's Tomato Soup,"tomato puree, high fructose corn syrup, wheat flour, water, salt, potassium chloride, flavoring, citric acid, lower sodium natural sea salt",https://world.openfoodfacts.org/product/0051000000012,wheat,wheat
+41,Goldfish Crackers,"enriched wheat flour, cheddar cheese, vegetable oils, salt, yeast, sugar, spices, celery, onion powder",https://world.openfoodfacts.org/product/0014100078278,"wheat, milk, celery","wheat, milk"
+42,Ritz Crackers,"enriched flour, soybean oil, sugar, partially hydrogenated cottonseed oil, salt, leavening, high fructose corn syrup, soy lecithin, malted barley flour",https://world.openfoodfacts.org/product/0044000000605,"wheat, soya, barley","wheat, soy"
+43,Special K Cereal,"rice, wheat gluten, sugar, defatted wheat germ, salt, malt flavor, vitamins and minerals",https://world.openfoodfacts.org/product/0038000016110,"wheat, gluten",wheat
+44,Tuna Helper,"enriched pasta, corn starch, salt, enriched flour, onion, garlic, whey, modified whey, vegetable oil, natural flavor",https://world.openfoodfacts.org/product/0016000412101,"wheat, milk","wheat, milk"
+45,Old El Paso Taco Shells,"limed white corn flour, palm oil, salt",https://world.openfoodfacts.org/product/0046000201019,corn,
+46,Annie's Mac & Cheese,"organic pasta, whey, cultured real cheddar cheese, salt, nonfat milk, butter, corn starch, citric acid, sunflower oil",https://world.openfoodfacts.org/product/0013562300057,"wheat, milk","wheat, milk"
+47,Hormel Chili with Beans,"water, beef and pork, beans, tomatoes, corn flour, salt, chili powder, flavoring, sugar, spices",https://world.openfoodfacts.org/product/0037600102606,corn,
+48,Cheetos Crunchy,"enriched corn meal, vegetable oil, cheese seasoning whey, cheddar cheese, canola oil, maltodextrin, salt, whey protein concentrate, msg, natural and artificial flavors",https://world.openfoodfacts.org/product/0028400040112,milk,milk
+49,Pop-Tarts Strawberry,"enriched flour, corn syrup, high fructose corn syrup, dextrose, soybean and palm oil, cracker meal, wheat starch, salt, dried strawberries",https://world.openfoodfacts.org/product/0038000312106,"wheat, soya","wheat, soy"
+50,Smartfood White Cheddar,"popcorn, vegetable oil, whey, cheddar cheese, buttermilk, salt, natural flavor",https://world.openfoodfacts.org/product/0028400031103,milk,milk
+51,Nature Valley Protein Bars,"roasted peanuts, soy protein isolate, chicory root extract, sugar, vegetable oils, whey, tapioca starch, salt, soy lecithin",https://world.openfoodfacts.org/product/0016000413009,"peanuts, soya, milk","peanut, soy, milk"
+52,Cap'n Crunch Cereal,"corn flour, sugar, oat flour, brown sugar, palm oil, salt, niacinamide, iron, zinc oxide, bht",https://world.openfoodfacts.org/product/0030000011004,oats,
+53,Fritos Corn Chips,"corn, corn oil, salt",https://world.openfoodfacts.org/product/0028400000031,corn,
+54,Stouffer's Lasagna,"water, cooked pasta, tomato puree, cooked beef, skim milk, onions, low moisture part skim mozzarella cheese, wheat flour, parmesan cheese, sugar",https://world.openfoodfacts.org/product/0013800100000,"wheat, milk","wheat, milk"
+55,Tostitos Scoops,"corn, vegetable oil corn, canola, and or sunflower oil, salt",https://world.openfoodfacts.org/product/0028400070331,corn,
+56,Eggo Waffles,"enriched flour, water, vegetable oil, eggs, leavening, salt, whey, soy lecithin",https://world.openfoodfacts.org/product/0038000403101,"wheat, egg, milk, soya","wheat, egg, milk, soy"
+57,Knorr Chicken Bouillon,"salt, monosodium glutamate, corn starch, potassium chloride, chicken fat, sugar, hydrolyzed corn protein, onion powder, dried chicken meat, turmeric",https://world.openfoodfacts.org/product/0048001711613,corn,
+58,Rice-A-Roni Chicken,"rice, wheat flour, durum wheat semolina, salt, sugar, autolyzed yeast extract, hydrolyzed soy protein, onions, chicken broth",https://world.openfoodfacts.org/product/0030000061207,"wheat, soya","wheat, soy"
+59,Honey Nut Cheerios,"whole grain oats, sugar, corn starch, honey, brown sugar syrup, salt, tripotassium phosphate, canola oil, natural almond flavor",https://world.openfoodfacts.org/product/0016000124790,"oats, almonds",tree nut
+60,Lucky Charms,"whole grain oats, sugar, corn starch, corn syrup, dextrose, gelatin, salt, calcium carbonate",https://world.openfoodfacts.org/product/0016000121072,oats,
+61,Chips Ahoy!,"enriched flour, semisweet chocolate chips, sugar, soybean oil, high fructose corn syrup, leavening, salt, whey, soy lecithin, caramel color",https://world.openfoodfacts.org/product/0044000032026,"wheat, soya, milk","wheat, soy, milk"
+62,Nilla Wafers,"enriched flour, sugar, soybean oil, high fructose corn syrup, partially hydrogenated cottonseed oil, whey, eggs, salt, leavening, emulsifiers, natural and artificial flavor",https://world.openfoodfacts.org/product/0044000000001,"wheat, milk, egg","wheat, milk, egg"
+63,Pillsbury Crescent Rolls,"enriched flour, water, vegetable shortening, sugar, baking powder, salt, wheat starch, xanthan gum, natural and artificial flavor",https://world.openfoodfacts.org/product/0018000001202,wheat,wheat
+64,Betty Crocker Brownie Mix,"sugar, enriched flour bleached, fat reduced cocoa, corn syrup, palm oil, corn starch, salt, carob powder, artificial flavor",https://world.openfoodfacts.org/product/0016000409019,wheat,wheat
+65,Chef Boyardee Ravioli,"beef ravioli enriched wheat flour, water, beef, bread crumbs, tomato puree, water, high fructose corn syrup, salt, modified corn starch, soybean oil, flavorings",https://world.openfoodfacts.org/product/0064144043058,wheat,wheat
+66,Wheat Thins,"whole grain wheat flour, canola oil, sugar, corn starch, malt syrup, salt, refiners syrup, leavening",https://world.openfoodfacts.org/product/0044000028302,"wheat, barley",wheat
+67,Triscuit Crackers,"whole grain wheat, canola oil, salt",https://world.openfoodfacts.org/product/0044000002128,wheat,wheat
+68,Hot Pockets,"enriched flour, water, cooked beef steak ground, cheddar cheese, margarine, onions, seasoning, whey, soy lecithin",https://world.openfoodfacts.org/product/0043695071113,"wheat, milk, soya","wheat, milk, soy"
+69,Lean Cuisine Meatloaf,"meatloaf beef, pork, water, onions, rolled oats, textured soy protein, water, potatoes, skim milk, salt, spices",https://world.openfoodfacts.org/product/0013800102141,"oats, soya, milk","soy, milk"
+70,Velveeta Shells & Cheese,"enriched macaroni, cheese sauce whey, cheddar cheese, skim milk, canola oil, milk protein concentrate, sodium phosphate, contains less than of salt, lactic acid",https://world.openfoodfacts.org/product/0021000658931,"wheat, milk","wheat, milk"
+71,Kraft Singles,"milk, cheddar cheese, whey, milk protein concentrate, milkfat, sodium citrate, contains less than of calcium phosphate, salt, lactic acid, sorbic acid",https://world.openfoodfacts.org/product/0021000615262,milk,milk
+72,Hidden Valley Ranch,"vegetable oil soybean and or canola, water, egg yolk, sugar, salt, nonfat buttermilk, spices, dried garlic, dried onion, vinegar, phosphoric acid",https://world.openfoodfacts.org/product/0071100210431,"egg, milk, soya","egg, milk, soy"
+73,French's Yellow Mustard,"distilled vinegar, water, mustard seed, salt, turmeric, paprika, spice, natural flavors, garlic powder",https://world.openfoodfacts.org/product/0041500000251,mustard,
+74,V8 Vegetable Juice,"vegetable juice water and concentrated juices of tomatoes, carrots, celery, beets, parsley, lettuce, watercress, spinach, salt, vitamin c, natural flavoring, citric acid",https://world.openfoodfacts.org/product/0051000000227,celery,
+75,Prego Pasta Sauce,"tomato puree, diced tomatoes, sugar, canola oil, salt, dried onions, dried garlic, spices, citric acid",https://world.openfoodfacts.org/product/0051000025404,tomatoes,
+76,Famous Amos Cookies,"enriched flour, semi sweet chocolate chips, sugar, palm and soybean oil, corn syrup, molasses, salt, eggs, baking soda, natural and artificial flavors",https://world.openfoodfacts.org/product/0076677000300,"wheat, milk, soya, egg","wheat, milk, soy, egg"
+77,Hostess Twinkies,"enriched bleached wheat flour, water, sugar, corn syrup, high fructose corn syrup, partially hydrogenated vegetable shortening, dextrose, eggs, modified corn starch",https://world.openfoodfacts.org/product/0888109110613,"wheat, egg","wheat, egg"
+78,Little Debbie Oatmeal Creme Pies,"enriched bleached flour, corn syrup, sugar, palm and soybean oils, rolled oats, water, molasses, salt, whey, egg whites",https://world.openfoodfacts.org/product/0024300041066,"wheat, oats, soya, milk, egg","wheat, soy, milk, egg"
+79,Slim Jim,"beef, pork, mechanically separated chicken, water, salt, corn syrup, spices, dextrose, soy protein isolate, sodium nitrite",https://world.openfoodfacts.org/product/0026200117504,soya,soy
+80,Jack Link's Beef Jerky,"beef, water, sugar, salt, soy sauce, flavorings, hydrolyzed corn protein, yeast extract, sodium nitrite",https://world.openfoodfacts.org/product/0017082877526,soya,soy
+81,Spam Classic,"pork with ham, salt, water, modified potato starch, sugar, sodium nitrite",https://world.openfoodfacts.org/product/0037600106208,pork,
+82,StarKist Chunk Light Tuna,"light tuna, water, vegetable broth, salt",https://world.openfoodfacts.org/product/0080000001017,"fish, soya",soy
+83,Planters Mixed Nuts,"peanuts, cashews, almonds, brazil nuts, hazelnuts, pecans, vegetable oil, salt",https://world.openfoodfacts.org/product/0029000016147,"peanuts, cashews, almonds, brazil nuts, hazelnuts, pecans","peanut, tree nut"
+84,Clif Bar Chocolate Chip,"organic brown rice syrup, organic rolled oats, soy protein isolate, organic cane syrup, organic roasted soybeans, rice flour, cane sugar, unsweetened chocolate",https://world.openfoodfacts.org/product/0724418506111,"oats, soya",soy
+85,Kind Bars Dark Chocolate Nuts & Sea Salt,"mixed nuts almonds, peanuts, walnuts, chicory root fiber, honey, palm kernel oil, sugar, glucose syrup, rice flour, cocoa powder, sea salt, soy lecithin",https://world.openfoodfacts.org/product/0602652171121,"almonds, peanuts, walnuts, soya","tree nut, peanut, soy"
+86,Biscoff Spread,"original caramelized biscuits wheat flour, sugar, vegetable oils, candy sugar syrup, raising agent, soya flour, salt, cinnamon, rapeseed oil, sugar, emulsifier, citric acid",https://world.openfoodfacts.org/product/5410126006955,"wheat, soya","wheat, soy"
+87,Nutri-Grain Bars Strawberry,"whole grain oats, enriched flour, whole wheat flour, vegetable oil, sugar, corn syrup, strawberry puree concentrate, glycerin, fructose",https://world.openfoodfacts.org/product/0038000351204,"oats, wheat",wheat
+88,Gatorade Protein Bar,"milk protein isolate, whey protein isolate, sugar, corn syrup, palm kernel oil, roasted peanuts, cocoa, glycerin, soy lecithin",https://world.openfoodfacts.org/product/0052000000000,"milk, peanuts, soya","milk, peanut, soy"
+89,Honey Bunches of Oats,"whole grain wheat, sugar, rice, corn, whole grain rolled oats, canola oil, corn syrup, salt, barley malt extract, honey",https://world.openfoodfacts.org/product/0043000014134,"wheat, oats, barley",wheat
+90,Pop Secret Butter,"popcorn, palm oil, salt, natural flavor milk, color added, rosemary extract",https://world.openfoodfacts.org/product/0023100100000,milk,milk
+91,Chef Boyardee Spaghetti,"enriched pasta, tomato puree, water, beef, corn syrup, salt, modified corn starch, soybean oil, flavorings",https://world.openfoodfacts.org/product/0064144043010,wheat,wheat
+92,Progresso Chicken Noodle,"chicken broth, cooked chicken breast, egg noodles, carrots, celery, water, modified food starch, salt, chicken fat",https://world.openfoodfacts.org/product/0041196010118,"egg, wheat, celery","egg, wheat"
+93,Stouffer's Macaroni & Cheese,"cooked pasta, skim milk, water, cheddar cheese, wheat flour, soybean oil, salt, spices",https://world.openfoodfacts.org/product/0013800103407,"wheat, milk, soya","wheat, milk, soy"
+94,Lean Cuisine Chicken Enchilada,"cooked rice, water, skim milk, cooked chicken, corn tortilla, chili peppers, corn oil, spices, salt",https://world.openfoodfacts.org/product/0013800102103,milk,milk
+95,Healthy Choice Cafe Steamers,"cooked rice, grilled chicken, broccoli, water, soy sauce, sugar, corn starch, sesame oil, garlic",https://world.openfoodfacts.org/product/0021131000000,"soya, sesame",soy
+96,Totino's Pizza Rolls,"enriched flour, water, tomato puree, pepperoni, vegetable oil, modified corn starch, salt, spices, soy lecithin",https://world.openfoodfacts.org/product/0042800108000,"wheat, soya","wheat, soy"
+97,Digiorno Rising Crust Pizza,"enriched wheat flour, water, shredded mozzarella cheese, tomato paste, soybean oil, sugar, salt, yeast, spices",https://world.openfoodfacts.org/product/0071921000000,"wheat, milk, soya","wheat, milk, soy"
+98,McCormick Taco Seasoning,"spices chili pepper, paprika, oregano, corn starch, salt, onion, garlic, citric acid",https://world.openfoodfacts.org/product/0052100000000,corn,
+99,Old El Paso Salsa,"tomato puree, water, onions, jalapeno peppers, distilled vinegar, salt, corn starch, garlic powder",https://world.openfoodfacts.org/product/0046000234062,corn,
+100,Barilla Spaghetti,"semolina wheat, durum wheat flour, vitamins niacin, iron, thiamine, riboflavin, folic acid",https://world.openfoodfacts.org/product/0076808000000,"wheat, gluten",wheat
+101,Hunt's Tomato Paste,"tomatoes, citric acid",https://world.openfoodfacts.org/product/0027000000000,tomatoes,
+102,Swanson Chicken Broth,"chicken stock, salt, natural flavoring, yeast extract, chicken fat, onion juice concentrate",https://world.openfoodfacts.org/product/0051000000000,chicken,
+103,Starkist Tuna Creations,"light tuna, water, sunflower oil, vegetable broth, salt, guar gum",https://world.openfoodfacts.org/product/0080000000000,"fish, soya","fish, soy"
+104,Oscar Mayer Bacon,"pork cured with water, salt, sugar, sodium phosphates, sodium ascorbate, sodium nitrite",https://world.openfoodfacts.org/product/0044700000000,pork,
+105,Ball Park Franks,"mechanically separated chicken, pork, water, corn syrup, salt, potassium lactate, sodium phosphates, flavorings",https://world.openfoodfacts.org/product/0054500000000,"chicken, pork",
+106,Hillshire Farm Smoked Sausage,"pork, turkey, water, corn syrup, salt, sodium phosphates, sodium erythorbate, flavorings, sodium nitrite",https://world.openfoodfacts.org/product/0017082000000,"pork, turkey",
+107,Jimmy Dean Sausage Rolls,"pork, water, salt, spices, sugar, monosodium glutamate",https://world.openfoodfacts.org/product/0071700000000,pork,
+108,Ego Chocolate Chip Waffles,"enriched flour, water, chocolate chips, vegetable oil, eggs, leavening, salt, whey, soy lecithin",https://world.openfoodfacts.org/product/0038000403125,"wheat, egg, milk, soya","wheat, egg, milk, soy"
+109,Aunt Jemima Syrup,"corn syrup, high fructose corn syrup, water, cellulose gum, caramel color, salt, natural and artificial flavor",https://world.openfoodfacts.org/product/0030000000000,corn,
+110,Bisquick Original Mix,"enriched flour bleached, canola oil, corn starch, dextrose, leavening, salt, sugar",https://world.openfoodfacts.org/product/0016000401006,wheat,wheat
+111,Log Cabin Syrup,"corn syrup, water, sugar, salt, natural and artificial flavor, cellulose gum, caramel color",https://world.openfoodfacts.org/product/0014000000000,corn,
+112,Smucker's Strawberry Jam,"strawberries, high fructose corn syrup, corn syrup, fruit pectin, citric acid",https://world.openfoodfacts.org/product/0051500000000,strawberries,
+113,Welch's Grape Jelly,"concord grapes, corn syrup, high fructose corn syrup, fruit pectin, citric acid, sodium citrate",https://world.openfoodfacts.org/product/0041800000000,grapes,
+114,Skippy Super Chunk,"roasted peanuts, sugar, hydrogenated vegetable oil, salt",https://world.openfoodfacts.org/product/0037600106253,peanuts,peanut
+115,Peter Pan Peanut Butter,"roasted peanuts, sugar, hydrogenated vegetable oil, salt",https://world.openfoodfacts.org/product/0021130000000,peanuts,peanut
+116,Nutella & Go!,"hazelnut spread, breadsticks wheat flour, palm oil, salt, barley malt extract, yeast",https://world.openfoodfacts.org/product/0009800800000,"hazelnuts, milk, soya, wheat, barley","tree nut, milk, soy, wheat"
+117,Kind Healthy Grains Bars,"oats, cane sugar, brown rice, millet, buckwheat, amaranth, canola oil, honey, sea salt",https://world.openfoodfacts.org/product/0602652171121,oats,
+118,Fiber One Bars,"chicory root extract, whole grain oats, chocolate chips, rice flour, sugar, corn syrup, palm kernel oil, glycerin, soy lecithin",https://world.openfoodfacts.org/product/0016000413115,"oats, soya",soy
+119,Luna Bars,"soy protein isolate, organic cane syrup, organic rolled oats, organic cane sugar, palm kernel oil, vegetable glycerin, soy lecithin",https://world.openfoodfacts.org/product/0724418500000,"soya, oats",soy
+120,Zing Bars,"nut butter cashew or almond, rice protein, soluble tapioca fiber, cane sugar, dark chocolate, cocoa butter, sea salt",https://world.openfoodfacts.org/product/0854400000000,"cashews, almonds",tree nut
+121,RXBAR Blueberry,"dates, egg whites, almonds, cashews, blueberries, natural flavors",https://world.openfoodfacts.org/product/0857777000000,"egg, almonds, cashews","egg, tree nut"
+122,Quest Protein Bar,"protein blend milk protein isolate, whey protein isolate, soluble corn fiber, almonds, water, cocoa butter, erythritol",https://world.openfoodfacts.org/product/0888849000000,"milk, almonds","milk, tree nut"
+123,Larabar Apple Pie,"dates, almonds, unsweetened apples, walnuts, raisins, cinnamon",https://world.openfoodfacts.org/product/0813088000000,"almonds, walnuts",tree nut
+124,Think! High Protein Bar,"protein blend soy protein isolate, whey protein isolate, calcium caseinate, glycerin, maltitol, sugar, palm kernel oil, soy lecithin",https://world.openfoodfacts.org/product/0753656000000,"soya, milk","soy, milk"
+125,Pure Protein Bar,"protein blend milk protein isolate, whey protein isolate, whey protein concentrate, maltitol, glycerin, hydrolyzed collagen, soy lecithin",https://world.openfoodfacts.org/product/0749826000000,"milk, soya","milk, soy"
+126,Met-Rx Colossal Bar,"protein blend soy protein isolate, whey protein isolate, milk protein isolate, corn syrup, sugar, palm kernel oil, glycerin",https://world.openfoodfacts.org/product/0786563000000,"soya, milk","soy, milk"
+127,Muscle Milk Shake,"water, milk protein isolate, calcium caseinate, sodium caseinate, soluble corn fiber, canola oil, sunflower oil, natural flavors",https://world.openfoodfacts.org/product/0876063000000,milk,milk
+128,Premier Protein Shake,"water, milk protein concentrate, calcium caseinate, cocoa powder, soluble corn fiber, sunflower oil, natural and artificial flavors",https://world.openfoodfacts.org/product/0643843000000,milk,milk
+129,Ensure Original,"water, corn maltodextrin, sugar, milk protein concentrate, soy oil, soy protein isolate, canola oil",https://world.openfoodfacts.org/product/0070074000000,"milk, soya","milk, soy"
+130,SlimFast Shake,"water, milk protein concentrate, canola oil, maltodextrin, cocoa, cellulose gel, mono and diglycerides, soy lecithin",https://world.openfoodfacts.org/product/0008461000000,"milk, soya","milk, soy"
+131,Glucerna Shake,"water, corn maltodextrin, milk protein concentrate, fructose, glycerine, soy protein isolate, high oleic safflower oil",https://world.openfoodfacts.org/product/0070074000000,"milk, soya","milk, soy"
+132,Boost Original,"water, glucose syrup, sugar, milk protein concentrate, vegetable oil, vitamins and minerals, soy lecithin",https://world.openfoodfacts.org/product/0041679000000,"milk, soya","milk, soy"
+133,Carnation Breakfast Essentials,"nonfat milk, sugar, corn syrup, cocoa, calcium phosphate, magnesium hydroxide, soy lecithin",https://world.openfoodfacts.org/product/0050000000000,"milk, soya","milk, soy"
+134,Ovaltine Chocolate,"sugar, malt extract barley, corn, cocoa, whey, nonfat milk, caramel color, soy lecithin",https://world.openfoodfacts.org/product/0028000000000,"barley, corn, milk, soya","milk, soy"
+135,Nesquik Chocolate Powder,"sugar, cocoa, soy lecithin, salt, carrageenan, natural flavor, cinnamon",https://world.openfoodfacts.org/product/0028000000000,soya,soy
+136,Hershey's Syrup,"high fructose corn syrup, corn syrup, water, cocoa, sugar, salt, mono and diglycerides, xanthan gum, vanillin",https://world.openfoodfacts.org/product/0034000000000,corn,
+137,Ghirardelli Chocolate Sauce,"sugar, water, fructose, cocoa, unsweetened chocolate, potassium sorbate, salt, soy lecithin",https://world.openfoodfacts.org/product/0747599000000,soya,soy
+138,Pillsbury Chocolate Cake Mix,"sugar, enriched flour bleached, fat reduced cocoa, corn syrup, cocoa processed with alkali, wheat starch",https://world.openfoodfacts.org/product/0018000003923,wheat,wheat
+139,Gold Medal All Purpose Flour,"enriched wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid",https://world.openfoodfacts.org/product/0016000105102,"wheat, gluten",wheat
+140,Log Cabin All Natural Syrup,"cane sugar, water, tapioca syrup, natural flavor, caramel color",https://world.openfoodfacts.org/product/0014000003513,corn,
+141,Hormel Pepperoni,"pork, beef, salt, spices, dextrose, lactic acid starter culture, oleoresin of paprika, flavoring, sodium nitrite",https://world.openfoodfacts.org/product/0037600115004,"pork, beef",
+142,Oscar Mayer Beef Franks,"beef, water, corn syrup, salt, potassium lactate, sodium phosphates, sodium diacetate, flavorings, sodium ascorbate, sodium nitrite",https://world.openfoodfacts.org/product/0044700010166,beef,
+143,Hebrew National Beef Franks,"beef, water, salt, spice, sodium erythorbate, sodium nitrite, extractives of paprika",https://world.openfoodfacts.org/product/0030780006245,beef,
+144,Eggland's Best Large Eggs,eggs,https://world.openfoodfacts.org/product/0715141500041,egg,egg
+145,Land O'Lakes Salted Butter,"cream, salt",https://world.openfoodfacts.org/product/0034500151322,milk,milk
+146,Stonyfield Organic Yogurt,"cultured pasteurized wheat organic whole milk, organic cane sugar, organic vanilla extract",https://world.openfoodfacts.org/product/0052159701160,"milk, wheat","milk, wheat"
+147,Chobani Greek Yogurt,"cultured nonfat milk, cane sugar, water, fruit puree, natural flavors, fruit pectin",https://world.openfoodfacts.org/product/0818290011036,milk,milk
+148,Fage Total 0% Yogurt,cultured pasteurized skim milk,https://world.openfoodfacts.org/product/0089830000133,milk,milk
+149,Daisy Sour Cream,cultured cream,https://world.openfoodfacts.org/product/0073420000030,milk,milk
+150,Tillamook Sharp Cheddar,"cultured milk, salt, enzymes, annatto",https://world.openfoodfacts.org/product/0028300000415,milk,milk
+151,Aqua Panna,natural mineral water,https://world.openfoodfacts.org/product/0041508201019,,
+152,Perrier,carbonated natural mineral water,https://world.openfoodfacts.org/product/0074780000000,,
+153,Fiji Water,natural artesian water,https://world.openfoodfacts.org/product/0632565000000,,
+154,Smartwater,"vapor distilled water, calcium chloride, magnesium chloride, potassium bicarbonate",https://world.openfoodfacts.org/product/0786162000000,,
+155,Arrowhead Water,mountain spring water,https://world.openfoodfacts.org/product/0071040000000,,
+156,Pure Life Water,"purified water, calcium chloride, sodium bicarbonate, magnesium sulfate",https://world.openfoodfacts.org/product/0068274000000,,
+157,Dasani Water,"purified water, magnesium sulfate, potassium chloride, salt",https://world.openfoodfacts.org/product/0049000031653,,
+158,Poland Spring,natural spring water,https://world.openfoodfacts.org/product/0075720000000,,
+159,Icelandic Glacial,natural spring water,https://world.openfoodfacts.org/product/0893919000000,,
+160,Voss Still,artesian water,https://world.openfoodfacts.org/product/0682430000000,,
+161,Ocean Spray Cranberry,"cranberry juice from concentrate, water, sugar, ascorbic acid",https://world.openfoodfacts.org/product/0031200000000,,
+162,Welch's White Grape,"white grape juice from concentrate, citric acid, vitamin c",https://world.openfoodfacts.org/product/0041800000000,,
+163,Simply Lemonade,"water, cane sugar, lemon juice, natural flavors",https://world.openfoodfacts.org/product/0025000000000,,
+164,Minute Maid Apple,"apple juice from concentrate, vitamin c",https://world.openfoodfacts.org/product/0025000000000,,
+165,Dole Pineapple Juice,"pineapple juice, clarified pineapple juice, vitamin c, vitamin e, vitamin a",https://world.openfoodfacts.org/product/0038900000000,,
+166,Pom Wonderful,pomegranate juice,https://world.openfoodfacts.org/product/0812406000000,,
+167,Arizona Iced Tea,"premium black tea, filtered water, high fructose corn syrup, citric acid, natural flavor",https://world.openfoodfacts.org/product/0613008000000,,
+168,Snapple Peach Tea,"filter water, sugar, citric acid, tea, natural flavors",https://world.openfoodfacts.org/product/0076183000000,,
+169,Gatorade Lemon Lime,"water, sugar, dextrose, citric acid, salt, sodium citrate, monopotassium phosphate, natural flavor",https://world.openfoodfacts.org/product/0052000000000,,
+170,Powerade Mountain Berry,"water, high fructose corn syrup, salt, citric acid, natural flavors",https://world.openfoodfacts.org/product/0049000000000,,
+171,Vitaminwater Dragonfruit,"reverse osmosis water, cane sugar, citric acid, natural flavors, fruit and vegetable juice for color",https://world.openfoodfacts.org/product/0078616200000,,
+172,Sprite,"carbonated water, high fructose corn syrup, citric acid, natural flavors, sodium citrate, sodium benzoate",https://world.openfoodfacts.org/product/0049000000000,,
+173,Fanta Orange,"carbonated water, high fructose corn syrup, citric acid, sodium benzoate, natural flavors",https://world.openfoodfacts.org/product/0049000000000,,
+174,Mountain Dew,"carbonated water, high fructose corn syrup, citric acid, natural flavor, sodium benzoate, caffeine, gum arabic",https://world.openfoodfacts.org/product/0012000000000,,
+175,Dr Pepper,"carbonated water, high fructose corn syrup, caramel color, phosphoric acid, natural and artificial flavors, sodium benzoate, caffeine",https://world.openfoodfacts.org/product/0078000000000,,
+176,Mug Root Beer,"carbonated water, high fructose corn syrup, caramel color, sodium benzoate, citric acid, natural and artificial flavors, quillaia extract",https://world.openfoodfacts.org/product/0012000000000,,
+177,Canada Dry Ginger Ale,"carbonated water, high fructose corn syrup, citric acid, sodium benzoate, natural flavors, caramel color",https://world.openfoodfacts.org/product/0078000000000,,
+178,Schweppes Tonic Water,"carbonated water, high fructose corn syrup, citric acid, sodium benzoate, quinine, natural flavors",https://world.openfoodfacts.org/product/0078000000000,,
+179,Aquafina,purified water,https://world.openfoodfacts.org/product/0012000000000,,
+180,Sparkling Ice Black Raspberry,"carbonated water, citric acid, fruit and vegetable juice for color, natural flavors, sucralose",https://world.openfoodfacts.org/product/0016571000000,,
+181,LaCroix Lemon,"carbonated water, natural flavor",https://world.openfoodfacts.org/product/0024463000000,,
+182,Bubly Lime,"carbonated water, natural flavor",https://world.openfoodfacts.org/product/0012000000000,,
+183,Topo Chico,carbonated mineral water,https://world.openfoodfacts.org/product/0021136000000,,
+184,S.Pellegrino,carbonated mineral water,https://world.openfoodfacts.org/product/0821211000000,,
+185,Gerber Pure Water,"purified water, magnesium sulfate, potassium bicarbonate, calcium chloride",https://world.openfoodfacts.org/product/0015000000000,,
+186,Propel Berry,"water, citric acid, sodium hexametaphosphate, natural flavor, potassium sorbate, ascorbic acid, sucralose",https://world.openfoodfacts.org/product/0052000000000,,
+187,Core Hydration,"purified water, magnesium carbonate, calcium chloride, potassium bicarbonate",https://world.openfoodfacts.org/product/0851877000000,,
+188,Essentia Water,"purified water, sodium bicarbonate, magnesium sulfate, potassium phosphate",https://world.openfoodfacts.org/product/0632565000000,,
+189,BodyArmor Strawberry Banana,"filtered water, coconut water concentrate, cane sugar, citric acid, magnesium oxide, fruit and vegetable juice for color",https://world.openfoodfacts.org/product/0858176000000,,
+190,Coconut Dream,"water, coconut cream, cane sugar, calcium carbonate, sea salt, vitamin a palmitate, vitamin d, vitamin b",https://world.openfoodfacts.org/product/0084326000000,,
+191,Rice Dream Original,"water, partially milled brown rice, expeller pressed high oleic safflower and or sunflower oil, sea salt",https://world.openfoodfacts.org/product/0084326000000,,
+192,Vita Coco Original,"coconut water, fruit sugar, vitamin c",https://world.openfoodfacts.org/product/0898999000000,,
+193,Zico Coconut Water,coconut water,https://world.openfoodfacts.org/product/0894086000000,,
+194,Harmless Harvest,organic coconut water,https://world.openfoodfacts.org/product/0817938000000,,
+195,Blue Diamond Almond Breeze Unsweetened,"almondmilk filtered water, almonds, calcium carbonate, sea salt, potassium citrate, sunflower lecithin, vitamin a palmitate",https://world.openfoodfacts.org/product/0041570000000,,
+196,Pacific Foods Oat Milk,"water, oats, oat bran, gellan gum, sea salt, tricalcium phosphate",https://world.openfoodfacts.org/product/0052603000000,,
+197,Silk Vanilla Almondmilk,"almondmilk filtered water, almonds, cane sugar, calcium carbonate, sea salt, natural flavor, vitamin a palmitate",https://world.openfoodfacts.org/product/0025293000000,,
+198,Starbucks Cold Brew Black,"water, coffee",https://world.openfoodfacts.org/product/0012000000000,,
+199,Folgers Classic Roast,pure coffee,https://world.openfoodfacts.org/product/0025500000000,,
+200,Maxwell House Original,pure coffee,https://world.openfoodfacts.org/product/0043000000000,,

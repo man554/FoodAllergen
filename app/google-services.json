@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207487157192",
+    "project_id": "foodallergenslm-76ca6",
+    "storage_bucket": "foodallergenslm-76ca6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207487157192:android:5d02db559064bfca9576fd",
+        "android_client_info": {
+          "package_name": "com.example.foodallergenslm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa_bjW-OcelQ7QFxMHYqhZK3GTIy3D-1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,201 @@
+F001;Chocolate Milk;https://world.openfoodfacts.org/product/3017620422003;milk,sugar,cocoa;milk
+F002;Peanut Butter;https://world.openfoodfacts.org/product/5000159484695;peanut,oil,salt;peanut
+F003;Egg Noodles;https://world.openfoodfacts.org/product/8888888888803;wheat,egg,water;wheat,egg
+F004;Cheese Pizza;https://world.openfoodfacts.org/product/8888888888804;wheat,cheese,tomato;milk,wheat
+F005;Soy Sauce;https://world.openfoodfacts.org/product/8888888888805;soy,wheat,salt;soy,wheat
+F006;Fish Crackers;https://world.openfoodfacts.org/product/8888888888806;fish,starch,salt;fish
+F007;Shrimp Paste;https://world.openfoodfacts.org/product/8888888888807;shrimp,salt;shellfish
+F008;Sesame Cookies;https://world.openfoodfacts.org/product/8888888888808;wheat,sesame,sugar;wheat,sesame
+F009;Almond Milk;https://world.openfoodfacts.org/product/8888888888809;almond,water;tree nut
+F010;Butter Bread;https://world.openfoodfacts.org/product/8888888888810;wheat,butter,yeast;milk,wheat
+F011;Yogurt Drink;https://world.openfoodfacts.org/product/8888888888811;milk,sugar;milk
+F012;Soy Milk;https://world.openfoodfacts.org/product/8888888888812;soy,water;soy
+F013;Fish Balls;https://world.openfoodfacts.org/product/8888888888813;fish,starch;fish
+F014;Egg Mayo Sandwich;https://world.openfoodfacts.org/product/8888888888814;egg,wheat,oil;egg,wheat
+F015;Peanut Cookies;https://world.openfoodfacts.org/product/8888888888815;peanut,wheat,sugar;peanut,wheat
+F016;Milk Chocolate Bar;https://world.openfoodfacts.org/product/8800000000016;milk,sugar,cocoa;milk
+F017;Wheat Crackers;https://world.openfoodfacts.org/product/8800000000017;wheat,oil,salt;wheat
+F018;Soy Protein Drink;https://world.openfoodfacts.org/product/8800000000018;soy,water,sugar;soy
+F019;Peanut Energy Bar;https://world.openfoodfacts.org/product/8800000000019;peanut,oats,honey;peanut
+F020;Egg Biscuits;https://world.openfoodfacts.org/product/8800000000020;egg,wheat,sugar;egg,wheat
+F021;Fish Sausage;https://world.openfoodfacts.org/product/8800000000021;fish,starch,salt;fish
+F022;Shrimp Crackers;https://world.openfoodfacts.org/product/8800000000022;shrimp,starch;shellfish
+F023;Sesame Bread;https://world.openfoodfacts.org/product/8800000000023;wheat,sesame,yeast;wheat,sesame
+F024;Cashew Nuts Snack;https://world.openfoodfacts.org/product/8800000000024;cashew,salt;tree nut
+F025;Cheese Sandwich;https://world.openfoodfacts.org/product/8800000000025;wheat,cheese,butter;milk,wheat
+F026;Yogurt Cup;https://world.openfoodfacts.org/product/8800000000026;milk,sugar;milk
+F027;Soy Biscuits;https://world.openfoodfacts.org/product/8800000000027;soy,wheat,sugar;soy,wheat
+F028;Fish Fingers;https://world.openfoodfacts.org/product/8800000000028;fish,wheat,oil;fish,wheat
+F029;Egg Fried Rice;https://world.openfoodfacts.org/product/8800000000029;rice,egg,oil;egg
+F030;Peanut Candy;https://world.openfoodfacts.org/product/8800000000030;peanut,sugar;peanut
+F031;Milk Cookies;https://world.openfoodfacts.org/product/8800000000031;wheat,milk,sugar;milk,wheat
+F032;Egg Tart;https://world.openfoodfacts.org/product/8800000000032;egg,wheat,butter;egg,wheat,milk
+F033;Soy Snack;https://world.openfoodfacts.org/product/8800000000033;soy,corn,salt;soy
+F034;Fish Curry Paste;https://world.openfoodfacts.org/product/8800000000034;fish,spices,salt;fish
+F035;Shrimp Dumpling;https://world.openfoodfacts.org/product/8800000000035;shrimp,wheat;wheat,shellfish
+F036;Sesame Oil Biscuit;https://world.openfoodfacts.org/product/8800000000036;wheat,sesame,oil;wheat,sesame
+F037;Almond Cookies;https://world.openfoodfacts.org/product/8800000000037;almond,wheat,sugar;tree nut,wheat
+F038;Peanut Sauce;https://world.openfoodfacts.org/product/8800000000038;peanut,oil,salt;peanut
+F039;Milk Ice Cream;https://world.openfoodfacts.org/product/8800000000039;milk,sugar;milk
+F040;Egg Muffin;https://world.openfoodfacts.org/product/8800000000040;egg,wheat,milk;egg,wheat,milk
+F041;Soy Yogurt;https://world.openfoodfacts.org/product/8800000000041;soy,water;soy
+F042;Fish Burger;https://world.openfoodfacts.org/product/8800000000042;fish,wheat;fish,wheat
+F043;Shrimp Noodles;https://world.openfoodfacts.org/product/8800000000043;wheat,shrimp;wheat,shellfish
+F044;Sesame Crackers;https://world.openfoodfacts.org/product/8800000000044;wheat,sesame;sessame,wheat
+F045;Walnut Bread;https://world.openfoodfacts.org/product/8800000000045;walnut,wheat;tree nut,wheat
+F046;Milk Wafer;https://world.openfoodfacts.org/product/8800000000046;wheat,milk,sugar;milk,wheat
+F047;Egg Sandwich;https://world.openfoodfacts.org/product/8800000000047;egg,wheat,mayo;egg,wheat
+F048;Soy Bean Curd;https://world.openfoodfacts.org/product/8800000000048;soy,water;soy
+F049;Fish Fillet;https://world.openfoodfacts.org/product/8800000000049;fish,salt;fish
+F050;Shrimp Spring Roll;https://world.openfoodfacts.org/product/8800000000050;shrimp,wheat;wheat,shellfish
+F051;Sesame Bun;https://world.openfoodfacts.org/product/8800000000051;wheat,sesame;wheat,sesame
+F052;Hazelnut Spread;https://world.openfoodfacts.org/product/8800000000052;hazelnut,sugar;tree nut
+F053;Peanut Noodles;https://world.openfoodfacts.org/product/8800000000053;wheat,peanut,oil;wheat,peanut
+F054;Milk Pudding;https://world.openfoodfacts.org/product/8800000000054;milk,sugar;milk
+F055;Egg Cookies;https://world.openfoodfacts.org/product/8800000000055;egg,wheat,sugar;egg,wheat
+F056;Soy Crackers;https://world.openfoodfacts.org/product/8800000000056;soy,wheat,salt;soy,wheat
+F057;Fish Paste;https://world.openfoodfacts.org/product/8800000000057;fish,starch;fish
+F058;Shrimp Paste Sauce;https://world.openfoodfacts.org/product/8800000000058;shrimp,salt;shellfish
+F059;Sesame Rice Cake;https://world.openfoodfacts.org/product/8800000000059;rice,sesame;sessame
+F060;Almond Granola;https://world.openfoodfacts.org/product/8800000000060;oats,almond,honey;tree nut
+F061;Milk Chocolate Cookies;https://world.openfoodfacts.org/product/8800000000061;wheat,milk,sugar;milk,wheat
+F062;Egg Pasta;https://world.openfoodfacts.org/product/8800000000062;wheat,egg;wheat,egg
+F063;Soy Protein Bar;https://world.openfoodfacts.org/product/8800000000063;soy,oats;s soy
+F064;Fish Curry;https://world.openfoodfacts.org/product/8800000000064;fish,spices;fish
+F065;Shrimp Fried Rice;https://world.openfoodfacts.org/product/8800000000065;rice,shrimp; shellfish
+F066;Sesame Cookies;https://world.openfoodfacts.org/product/8800000000066;wheat,sesame;wheat,sesame
+F067;Walnut Cake;https://world.openfoodfacts.org/product/8800000000067;walnut,wheat;tree nut,wheat
+F068;Milk Bread;https://world.openfoodfacts.org/product/8800000000068;wheat,milk;milk,wheat
+F069;Egg Roll;https://world.openfoodfacts.org/product/8800000000069;egg,wheat;egg,wheat
+F070;Soy Yogurt Drink;https://world.openfoodfacts.org/product/8800000000070;soy,water;soy
+F071;Fish Nuggets;https://world.openfoodfacts.org/product/8800000000071;fish,wheat;fish,wheat
+F072;Shrimp Crackers;https://world.openfoodfacts.org/product/8800000000072;shrimp,starch;shellfish
+F073;Sesame Bagel;https://world.openfoodfacts.org/product/8800000000073;wheat,sesame;wheat,sesame
+F074;Cashew Cookies;https://world.openfoodfacts.org/product/8800000000074;cashew,wheat;tree nut,wheat
+F075;Milk Ice Cream Cone;https://world.openfoodfacts.org/product/8800000000075;milk,wheat;milk,wheat
+F076;Egg Pancake;https://world.openfoodfacts.org/product/8800000000076;egg,wheat;egg,wheat
+F077;Soy Chips;https://world.openfoodfacts.org/product/8800000000077;soy,corn;soy
+F078;Fish Soup;https://world.openfoodfacts.org/product/8800000000078;fish,water;fish
+F079;Shrimp Dumplings;https://world.openfoodfacts.org/product/8800000000079;shrimp,wheat;wheat,shellfish
+F080;Sesame Energy Bar;https://world.openfoodfacts.org/product/8800000000080;sesame,honey;sesame
+F081;Milk Cream Biscuit;https://world.openfoodfacts.org/product/8800000000081;wheat,milk,sugar;milk,wheat
+F082;Egg Sponge Cake;https://world.openfoodfacts.org/product/8800000000082;egg,wheat,sugar;egg,wheat
+F083;Soy Bean Snack;https://world.openfoodfacts.org/product/8800000000083;soy,corn,salt;soy
+F084;Fish Curry Noodles;https://world.openfoodfacts.org/product/8800000000084;fish,wheat,spices;fish,wheat
+F085;Shrimp Tempura;https://world.openfoodfacts.org/product/8800000000085;shrimp,wheat;wheat,shellfish
+F086;Sesame Crackers;https://world.openfoodfacts.org/product/8800000000086;wheat,sesame;wheat,sesame
+F087;Almond Chocolate;https://world.openfoodfacts.org/product/8800000000087;almond,milk,cocoa;tree nut,milk
+F088;Peanut Butter Cookies;https://world.openfoodfacts.org/product/8800000000088;peanut,wheat,sugar;peanut,wheat
+F089;Milk Yogurt Bar;https://world.openfoodfacts.org/product/8800000000089;milk,sugar;milk
+F090;Egg Fried Noodles;https://world.openfoodfacts.org/product/8800000000090;egg,wheat,oil;egg,wheat
+F091;Soy Milk Dessert;https://world.openfoodfacts.org/product/8800000000091;soy,water,sugar;soy
+F092;Fish Burger Patty;https://world.openfoodfacts.org/product/8800000000092;fish,wheat;fish,wheat
+F093;Shrimp Sambal;https://world.openfoodfacts.org/product/8800000000093;shrimp,chili;shellfish
+F094;Sesame Rice Crackers;https://world.openfoodfacts.org/product/8800000000094;rice,sesame;sesame
+F095;Cashew Nut Bar;https://world.openfoodfacts.org/product/8800000000095;cashew,honey;tree nut
+F096;Milk Bread Roll;https://world.openfoodfacts.org/product/8800000000096;wheat,milk;milk,wheat
+F097;Egg Custard Tart;https://world.openfoodfacts.org/product/8800000000097;egg,wheat,milk;egg,wheat,milk
+F098;Soy Sauce Crackers;https://world.openfoodfacts.org/product/8800000000098;soy,wheat;soy,wheat
+F099;Fish Ball Soup;https://world.openfoodfacts.org/product/8800000000099;fish,water;fish
+F100;Shrimp Fried Noodles;https://world.openfoodfacts.org/product/8800000000100;wheat,shrimp;wheat,shellfish
+F101;Sesame Bagel Chips;https://world.openfoodfacts.org/product/8800000000101;wheat,sesame;wheat,sesame
+F102;Walnut Brownie;https://world.openfoodfacts.org/product/8800000000102;walnut,wheat,cocoa;tree nut,wheat
+F103;Milk Chocolate Drink;https://world.openfoodfacts.org/product/8800000000103;milk,cocoa,sugar;milk
+F104;Egg Omelette Wrap;https://world.openfoodfacts.org/product/8800000000104;egg,wheat;egg,wheat
+F105;Soy Energy Drink;https://world.openfoodfacts.org/product/8800000000105;soy,water;soy
+F106;Fish Crisps;https://world.openfoodfacts.org/product/8800000000106;fish,starch;fish
+F107;Shrimp Dumpling Soup;https://world.openfoodfacts.org/product/8800000000107;shrimp,water;shellfish
+F108;Sesame Honey Bar;https://world.openfoodfacts.org/product/8800000000108;sesame,honey;sesame
+F109;Almond Biscotti;https://world.openfoodfacts.org/product/8800000000109;almond,wheat;tree nut,wheat
+F110;Peanut Chocolate Bar;https://world.openfoodfacts.org/product/8800000000110;peanut,milk,cocoa;peanut,milk
+F111;Milk Custard;https://world.openfoodfacts.org/product/8800000000111;milk,egg,sugar;milk,egg
+F112;Egg Noodle Soup;https://world.openfoodfacts.org/product/8800000000112;egg,wheat,water;egg,wheat
+F113;Soy Crackers Mix;https://world.openfoodfacts.org/product/8800000000113;soy,wheat;soy,wheat
+F114;Fish Pie;https://world.openfoodfacts.org/product/8800000000114;fish,wheat,milk;fish,wheat,milk
+F115;Shrimp Rice Roll;https://world.openfoodfacts.org/product/8800000000115;rice,shrimp;shellfish
+F116;Sesame Wheat Toast;https://world.openfoodfacts.org/product/8800000000116;wheat,sesame;wheat,sesame
+F117;Hazelnut Spread Cookies;https://world.openfoodfacts.org/product/8800000000117;hazelnut,wheat;tree nut,wheat
+F118;Milk Pancake;https://world.openfoodfacts.org/product/8800000000118;milk,wheat,egg;milk,wheat,egg
+F119;Egg Sandwich Bread;https://world.openfoodfacts.org/product/8800000000119;egg,wheat;egg,wheat
+F120;Soy Bean Cake;https://world.openfoodfacts.org/product/8800000000120;soy,wheat;soy,wheat
+F121;Fish Noodle Soup;https://world.openfoodfacts.org/product/8800000000121;fish,wheat;fish,wheat
+F122;Shrimp Crispy Roll;https://world.openfoodfacts.org/product/8800000000122;shrimp,wheat;wheat,shellfish
+F123;Sesame Seed Cookies;https://world.openfoodfacts.org/product/8800000000123;wheat,sesame;wheat,sesame
+F124;Pecan Pie Slice;https://world.openfoodfacts.org/product/8800000000124;pecan,wheat;tree nut,wheat
+F125;Milk Butter Cookies;https://world.openfoodfacts.org/product/8800000000125;milk,wheat,butter;milk,wheat
+F126;Egg Cream Bun;https://world.openfoodfacts.org/product/8800000000126;egg,wheat,milk;egg,wheat,milk
+F127;Soy Flour Biscuits;https://world.openfoodfacts.org/product/8800000000127;soy,wheat;soy,wheat
+F128;Fish Sauce Paste;https://world.openfoodfacts.org/product/8800000000128;fish,salt;fish
+F129;Shrimp Paste Rice;https://world.openfoodfacts.org/product/8800000000129;rice,shrimp;shellfish
+F130;Sesame Wheat Crackers;https://world.openfoodfacts.org/product/8800000000130;wheat,sesame;wheat,sesame
+F131;Almond Energy Balls;https://world.openfoodfacts.org/product/8800000000131;almond,honey;tree nut
+F132;Peanut Granola Bar;https://world.openfoodfacts.org/product/8800000000132;peanut,oats;peanut
+F133;Milk Chocolate Muffin;https://world.openfoodfacts.org/product/8800000000133;milk,wheat,egg;milk,wheat,egg
+F134;Egg Rice Noodles;https://world.openfoodfacts.org/product/8800000000134;egg,rice;egg
+F135;Soy Snack Mix;https://world.openfoodfacts.org/product/8800000000135;soy,corn;soy
+F136;Fish Puff Pastry;https://world.openfoodfacts.org/product/8800000000136;fish,wheat;fish,wheat
+F137;Shrimp Wheat Crackers;https://world.openfoodfacts.org/product/8800000000137;shrimp,wheat;wheat,shellfish
+F138;Sesame Milk Bun;https://world.openfoodfacts.org/product/8800000000138;wheat,sesame,milk;wheat,sesame,milk
+F139;Walnut Oat Bar;https://world.openfoodfacts.org/product/8800000000139;walnut,oats;tree nut
+F140;Milk Cream Roll;https://world.openfoodfacts.org/product/8800000000140;milk,wheat;milk,wheat
+F141;Egg Custard Bun;https://world.openfoodfacts.org/product/8800000000141;egg,wheat;egg,wheat
+F142;Soy Noodle Snack;https://world.openfoodfacts.org/product/8800000000142;soy,wheat;soy,wheat
+F143;Fish Wheat Porridge;https://world.openfoodfacts.org/product/8800000000143;fish,wheat;fish,wheat
+F144;Shrimp Noodle Soup;https://world.openfoodfacts.org/product/8800000000144;shrimp,wheat;wheat,shellfish
+F145;Sesame Almond Bar;https://world.openfoodfacts.org/product/8800000000145;sesame,almond;sesame,tree nut
+F146;Cashew Milk Drink;https://world.openfoodfacts.org/product/8800000000146;cashew,water;tree nut
+F147;Milk Egg Roll Cake;https://world.openfoodfacts.org/product/8800000000147;milk,egg,wheat;milk,egg,wheat
+F148;Egg Wheat Crackers;https://world.openfoodfacts.org/product/8800000000148;egg,wheat;egg,wheat
+F149;Soy Fish Snack;https://world.openfoodfacts.org/product/8800000000149;soy,fish;soy,fish
+F150;Peanut Sesame Bar;https://world.openfoodfacts.org/product/8800000000150;peanut,sesame;peanut,sesame
+F151;Mineral Water;https://world.openfoodfacts.org/product/9900000000151;water;
+F152;Apple Juice;https://world.openfoodfacts.org/product/9900000000152;apple,water;
+F153;Orange Juice;https://world.openfoodfacts.org/product/9900000000153;orange,water;
+F154;Grape Juice;https://world.openfoodfacts.org/product/9900000000154;grape,water;
+F155;Tomato Sauce;https://world.openfoodfacts.org/product/9900000000155;tomato,salt,sugar;
+F156;Potato Chips;https://world.openfoodfacts.org/product/9900000000156;potato,oil,salt;
+F157;Corn Chips;https://world.openfoodfacts.org/product/9900000000157;corn,oil,salt;
+F158;Rice Crackers;https://world.openfoodfacts.org/product/9900000000158;rice,salt;
+F159;Plain Rice;https://world.openfoodfacts.org/product/9900000000159;rice;
+F160;Oat Porridge;https://world.openfoodfacts.org/product/9900000000160;oats,water;
+F161;Black Coffee;https://world.openfoodfacts.org/product/9900000000161;coffee;
+F162;Green Tea;https://world.openfoodfacts.org/product/9900000000162;tea,water;
+F163;Herbal Tea;https://world.openfoodfacts.org/product/9900000000163;herbs,water;
+F164;Sparkling Water;https://world.openfoodfacts.org/product/9900000000164;water,carbon dioxide;
+F165;Lemon Juice;https://world.openfoodfacts.org/product/9900000000165;lemon,water;
+F166;Pineapple Juice;https://world.openfoodfacts.org/product/9900000000166;pineapple,water;
+F167;Mango Juice;https://world.openfoodfacts.org/product/9900000000167;mango,water;
+F168;Strawberry Jam;https://world.openfoodfacts.org/product/9900000000168;strawberry,sugar;
+F169;Blueberry Jam;https://world.openfoodfacts.org/product/9900000000169;blueberry,sugar;
+F170;Tomato Ketchup;https://world.openfoodfacts.org/product/9900000000170;tomato,sugar,salt;
+F171;Chili Sauce;https://world.openfoodfacts.org/product/9900000000171;chili,salt,vinegar;
+F172;Vegetable Soup;https://world.openfoodfacts.org/product/9900000000172;vegetable,water,salt;
+F173;Pumpkin Soup;https://world.openfoodfacts.org/product/9900000000173;pumpkin,water,salt;
+F174;Carrot Juice;https://world.openfoodfacts.org/product/9900000000174;carrot,water;
+F175;Beetroot Juice;https://world.openfoodfacts.org/product/9900000000175;beetroot,water;
+F176;Cucumber Juice;https://world.openfoodfacts.org/product/9900000000176;cucumber,water;
+F177;Mixed Fruit Juice;https://world.openfoodfacts.org/product/9900000000177;fruit,water;
+F178;Vegetable Broth;https://world.openfoodfacts.org/product/9900000000178;vegetable,water;
+F179;Tomato Puree;https://world.openfoodfacts.org/product/9900000000179;tomato;
+F180;Mashed Potato;https://world.openfoodfacts.org/product/9900000000180;potato,salt;
+F181;Sweet Corn;https://world.openfoodfacts.org/product/9900000000181;corn,water;
+F182;Boiled Rice Noodles;https://world.openfoodfacts.org/product/9900000000182;rice,water;
+F183;Plain Pasta;https://world.openfoodfacts.org/product/9900000000183;pasta,water;
+F184;Vegetable Salad;https://world.openfoodfacts.org/product/9900000000184;vegetable;
+F185;Fruit Salad;https://world.openfoodfacts.org/product/9900000000185;fruit;
+F186;Tomato Juice;https://world.openfoodfacts.org/product/9900000000186;tomato,water;
+F187;Apple Sauce;https://world.openfoodfacts.org/product/9900000000187;apple,sugar;
+F188;Pear Juice;https://world.openfoodfacts.org/product/9900000000188;pear,water;
+F189;Watermelon Juice;https://world.openfoodfacts.org/product/9900000000189;watermelon,water;
+F190;Coconut Water;https://world.openfoodfacts.org/product/9900000000190;coconut,water;
+F191;Plain Crackers;https://world.openfoodfacts.org/product/9900000000191;wheat flour,water,salt;
+F192;Vegetable Pickles;https://world.openfoodfacts.org/product/9900000000192;vegetable,salt,vinegar;
+F193;Rice Porridge;https://world.openfoodfacts.org/product/9900000000193;rice,water;
+F194;Fruit Smoothie;https://world.openfoodfacts.org/product/9900000000194;fruit,water;
+F195;Tomato Relish;https://world.openfoodfacts.org/product/9900000000195;tomato,sugar,vinegar;
+F196;Vegetable Juice;https://world.openfoodfacts.org/product/9900000000196;vegetable,water;
+F197;Plain Oats;https://world.openfoodfacts.org/product/9900000000197;oats;
+F198;Brown Rice;https://world.openfoodfacts.org/product/9900000000198;rice;
+F199;Fruit Ice Pop;https://world.openfoodfacts.org/product/9900000000199;fruit,water;
+F200;Spring Water;https://world.openfoodfacts.org/product/9900000000200;water;
+
