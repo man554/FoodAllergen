@@ -5,17 +5,25 @@ import java.io.File
 
 object ModelUtils {
 
-    fun copyModelIfNeeded(context: Context): String {
-        val modelName = "qwen2.5-1.5b-instruct-q4_k_m.gguf"
-        val outFile = File(context.filesDir, modelName)
+    /**
+     * Copies a model file from assets to internal storage if not already present.
+     * Returns the absolute path to the copied model.
+     */
+    fun copyModelFromAssets(
+        context: Context,
+        assetFileName: String
+    ): String {
+
+        val outFile = File(context.filesDir, assetFileName)
 
         if (!outFile.exists()) {
-            context.assets.open(modelName).use { input ->
+            context.assets.open(assetFileName).use { input ->
                 outFile.outputStream().use { output ->
                     input.copyTo(output)
                 }
             }
         }
+
         return outFile.absolutePath
     }
 }

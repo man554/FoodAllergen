@@ -35,18 +35,4 @@ object InferenceUtils {
 
         return rawOutput to metrics
     }
-
-    fun normalizePrediction(raw: String): List<String> {
-        val allowed = setOf(
-            "milk", "egg", "peanut", "tree nut",
-            "wheat", "soy", "fish", "shellfish", "sesame"
-        )
-
-        return raw.lowercase()
-            .replace(Regex("[^a-z, ]"), "")
-            .split(",", " ")
-            .map { it.trim() }
-            .filter { it in allowed }
-            .distinct()
-    }
 }
