@@ -1,21 +1,22 @@
 package com.example.foodallergenslm
 
 object PromptBuilder {
-
     fun build(ingredients: String): String {
         return """
-You are a food allergy classifier.
+        You are an allergen classifier.
+    
+        Ingredients:
+        $ingredients
 
-ALLOWED ALLERGENS:
-milk, egg, peanut, tree nut, wheat, soy, fish, shellfish, sesame
+        From this list ONLY:
+        milk, egg, peanut, tree nut, soy, wheat, sesame, fish, shellfish
 
-RULES:
-1. Output ONLY comma-separated allergens from the list
-2. If none, output exactly: none
-3. No explanations, no extra text
-
-Ingredients: $ingredients
-Output:
-""".trimIndent()
+        Output rules:
+- Output ONLY a comma-separated list of allergens from the allowed list
+- If no allergens are present, output exactly: none
+- Do NOT explain
+- Do NOT add any other text
+        """.trimIndent()
     }
 }
+

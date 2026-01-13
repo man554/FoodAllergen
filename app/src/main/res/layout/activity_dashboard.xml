@@ -1,59 +1,81 @@
-<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@android:color/white">
 
     <LinearLayout
-        android:orientation="vertical"
-        android:padding="16dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
 
+        <Button
+            android:id="@+id/btnExportCsv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export Metrics (CSV)"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Clear Results Button -->
+        <Button
+            android:id="@+id/btnClearResults"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="CLEAR RESULTS"
+            android:textAllCaps="true"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Prediction Quality -->
         <TextView
-            android:id="@+id/tvModel"
-            android:textStyle="bold"
-            android:textSize="18sp"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-
-        <TextView
-            android:id="@+id/tvDataset"
-            android:layout_marginBottom="12dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-
-        <TextView
+            android:layout_height="wrap_content"
             android:text="Prediction Quality"
+            android:textSize="18sp"
             android:textStyle="bold"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textColor="@color/purple_500"
+            android:layout_marginBottom="8dp"/>
 
-        <TextView
-            android:id="@+id/tvQuality"
-            android:layout_marginBottom="12dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:id="@+id/tableQuality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp"/>
 
+        <!-- Safety Metrics -->
         <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:text="Safety Metrics"
+            android:textSize="18sp"
             android:textStyle="bold"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textColor="@color/purple_500"
+            android:layout_marginBottom="8dp"/>
 
-        <TextView
-            android:id="@+id/tvSafety"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:id="@+id/tableSafety"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp"/>
 
+        <!-- Efficiency Metrics -->
         <TextView
-            android:text="Performance Metrics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Efficiency Metrics"
+            android:textSize="18sp"
             android:textStyle="bold"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textColor="@color/purple_500"
+            android:layout_marginBottom="8dp"/>
 
-        <TextView
-            android:id="@+id/tvPerformance"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:id="@+id/tableEfficiency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
     </LinearLayout>
 </ScrollView>

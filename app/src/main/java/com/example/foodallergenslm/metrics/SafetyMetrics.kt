@@ -54,10 +54,6 @@ class SafetyMetrics {
         else overPredictionCount.toDouble() / totalSamples
     }
 
-    /**
-     * Abstention (No-Allergen) Accuracy
-     * Correct empty predictions / actual no-allergen cases
-     */
     fun abstentionAccuracy(): Double {
         return if (noAllergenCases == 0) 0.0
         else correctAbstentions.toDouble() / noAllergenCases

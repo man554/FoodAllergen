@@ -15,6 +15,8 @@ data class InferenceMetrics (
     // Total time taken to complete the inference
     val latencyMs: Long,
 
+    val totalTimeSec: Double,
+
     // Memory snapshot
     val javaHeapKb: Long,
     val nativeHeapKb: Long,

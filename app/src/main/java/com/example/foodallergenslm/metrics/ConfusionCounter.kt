@@ -9,9 +9,6 @@ data class ConfusionCounts(
 
 object ConfusionCounter {
 
-    /**
-     * Count TP, FP, FN, TN for one prediction
-     */
     fun count(
         groundTruth: Set<String>,
         predicted: Set<String>,

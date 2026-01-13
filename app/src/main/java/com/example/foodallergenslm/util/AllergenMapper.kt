@@ -9,13 +9,17 @@ object AllergenMapper {
 
         if (rawOutput.isBlank()) return emptyList()
 
-        return rawOutput
-            .lowercase()
-            .replace("\n", ",")
-            .split(",")
-            .map { it.trim() }
-            .filter { it.isNotEmpty() }
-            .filter { it in allowedAllergens }
-            .distinct()
+        val text = rawOutput.lowercase()
+
+        val detected = mutableSetOf<String>()
+
+        for (allergen in allowedAllergens) {
+            if (allergen != "none" && text.contains(allergen)) {
+                detected.add(allergen)
+            }
+        }
+
+        return detected.toList()
     }
 }
+

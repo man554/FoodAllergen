@@ -22,15 +22,6 @@ object MetricsCalculator {
         else fn.toDouble() / (tp + fn)
     }
 
-    /**
-     * Hamming Loss
-     * (FP + FN) / (N × L)
-     *
-     * @param fp false positives
-     * @param fn false negatives
-     * @param samples number of food items (N)
-     * @param labels number of allergens (L)
-     */
     fun hammingLoss(
         fp: Int,
         fn: Int,
@@ -39,6 +30,14 @@ object MetricsCalculator {
     ): Double {
         return if (samples == 0 || labels == 0) 0.0
         else (fp + fn).toDouble() / (samples * labels)
+    }
+
+    fun exactMatchRatio(
+        exactMatches: Int,
+        totalSamples: Int
+    ): Double {
+        return if (totalSamples == 0) 0.0
+        else exactMatches.toDouble() / totalSamples
     }
 
 }

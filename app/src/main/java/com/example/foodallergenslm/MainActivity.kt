@@ -4,7 +4,11 @@ import com.example.foodallergenslm.model.PredictionResult
 
 import android.graphics.Color
 import android.os.Bundle
+import android.util.Log
 import android.widget.*
+import android.os.Debug
+import android.app.ActivityManager
+import android.content.Context
 import androidx.appcompat.app.AppCompatActivity
 import com.example.foodallergenslm.data.CsvLoader
 import com.example.foodallergenslm.model.*
@@ -12,6 +16,7 @@ import com.example.foodallergenslm.ui.*
 import com.example.foodallergenslm.util.*
 import com.example.foodallergenslm.metrics.*
 import com.example.foodallergenslm.export.*
+import android.view.View
 
 class MainActivity : AppCompatActivity() {
     private val allowedAllergens = setOf(
@@ -52,10 +57,6 @@ class MainActivity : AppCompatActivity() {
         val resultContainer = findViewById<LinearLayout>(R.id.resultContainer)
         val progressBar = findViewById<ProgressBar>(R.id.progressBar)
 
-        val modelPath = ModelUtils.copyModelFromAssets(
-            context = this,
-            assetFileName = selectedModel.assetFileName
-        )
 
         val allFood = CsvLoader.loadFoodData(this)
         datasets = splitInto20Datasets(allFood)
@@ -109,17 +110,24 @@ class MainActivity : AppCompatActivity() {
             Thread {
                 var firstItem = true
                 var success = true
-
                 val aggregator = ConfusionAggregator()
                 val safetyMetrics = SafetyMetrics()
-                val abstentionAccuracy = safetyMetrics.abstentionAccuracy()
                 val performanceAggregator = PerformanceAggregator()
+                var exactMatches = 0
+                var totalSamples = 0
+
+
+                val modelPath = ModelUtils.copyModelFromAssets(
+                    context = this,
+                    assetFileName = selectedModel.assetFileName
+                )
 
                 for (food in datasets[selectedDatasetIndex]) {
                     try {
 
                         val prompt = PromptBuilder.build(food.ingredients)
-                        val startTime = System.nanoTime()
+                        val am = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
+
                         val (raw, metrics) =
                             InferenceUtils.runInferenceWithMetrics(
                                 modelPath,
@@ -127,16 +135,20 @@ class MainActivity : AppCompatActivity() {
                                 ::runInference
                             )
 
-                        val endTime = System.nanoTime()
-                        val latencyMs = (endTime - startTime) / 1_000_000
-                        val ttftMs = metrics.ttft
-                        val totalTimeMs = metrics.latencyMs
-                        val javaHeapKb = MemoryUtils.getJavaHeapKb()
+                        Log.d("RAW_MODEL_LEN", raw.length.toString())
+                        Log.d("RAW_MODEL_OUTPUT", raw)
+
+
                         val performanceMetrics = PerformanceMetrics(
-                            latencyMs = latencyMs,
-                            ttftMs = ttftMs,
-                            totalTimeMs = totalTimeMs,
-                            javaHeapKb = javaHeapKb
+                            latencyMs = metrics.latencyMs,
+                            ttftMs = metrics.ttft,
+                            totalTimeMs = metrics.latencyMs,
+                            outputEvalTimeMs = metrics.oet,
+                            inputTokensPerSec = metrics.itps.toDouble(),
+                            outputTokensPerSec = metrics.otps.toDouble(),
+                            javaHeapKb = MemoryReader.javaHeapKb(),
+                            nativeHeapKb = MemoryReader.nativeHeapKb(),
+                            totalPssKb = MemoryReader.totalPssKb()
                         )
                         performanceAggregator.add(performanceMetrics)
 
@@ -153,6 +165,12 @@ class MainActivity : AppCompatActivity() {
                         val predictedSet = predictedAllergens
                             .filter { it != "none" }
                             .toSet()
+
+                        totalSamples++
+
+                        if (groundTruth == predictedSet) {
+                            exactMatches++
+                        }
 
                         val confusion = ConfusionCounter.count(
                             groundTruth = groundTruth,
@@ -217,6 +235,7 @@ class MainActivity : AppCompatActivity() {
                 runOnUiThread {
                     val hallucinationRate = safetyMetrics.hallucinationRate()
                     val overPredictionRate = safetyMetrics.overPredictionRate()
+                    val abstentionAccuracy = safetyMetrics.abstentionAccuracy()
 
                     val precision = MetricsCalculator.precision(
                         tp = aggregator.tp,
@@ -237,6 +256,11 @@ class MainActivity : AppCompatActivity() {
                     val fnr = MetricsCalculator.falseNegativeRate(
                         tp = aggregator.tp,
                         fn = aggregator.fn
+                    )
+
+                    val emr = MetricsCalculator.exactMatchRatio(
+                        exactMatches = exactMatches,
+                        totalSamples = totalSamples
                     )
 
                     val hammingLoss = MetricsCalculator.hammingLoss(
@@ -260,34 +284,60 @@ class MainActivity : AppCompatActivity() {
                         precision = precision,
                         recall = recall,
                         f1 = f1,
-                        fnr = fnr,
+                        emr = emr,
                         hammingLoss = hammingLoss,
+                        fnr = fnr,
                         hallucinationRate = hallucinationRate,
                         overPredictionRate = overPredictionRate,
                         abstentionAccuracy = abstentionAccuracy,
                         performance = avgPerformance
                     )
 
-                    val intent = Intent(this, DashboardActivity::class.java)
-                    intent.putExtra("metrics", dashboardMetrics)
-                    startActivity(intent)
-
+                    DashboardStore.addOrUpdate(dashboardMetrics)
                     MetricsCsvWriter.append(
                         context = this,
                         modelName = selectedModel.displayName,
                         datasetIndex = selectedDatasetIndex + 1,
+
+                        // Quality
                         precision = precision,
                         recall = recall,
                         f1 = f1,
+                        emr = emr,
                         fnr = fnr,
                         hammingLoss = hammingLoss,
+
+                        // Safety
                         hallucinationRate = hallucinationRate,
                         overPredictionRate = overPredictionRate,
-                        abstentionAccuracy = abstentionAccuracy
+                        abstentionAccuracy = abstentionAccuracy,
+
+                        // Efficiency (DOUBLE)
+                        latencyMs = avgPerformance.latencyMs.toDouble(),
+                        ttftMs = avgPerformance.ttftMs.toDouble(),
+                        totalTimeMs = avgPerformance.totalTimeMs.toDouble(),
+                        outputEvalTimeMs = avgPerformance.outputEvalTimeMs.toDouble(),
+                        inputTokensPerSec = avgPerformance.inputTokensPerSec,
+                        outputTokensPerSec = avgPerformance.outputTokensPerSec,
+                        javaHeapKb = avgPerformance.javaHeapKb
                     )
+
+
+
                     predictButton.isEnabled = true
                     progressBar.visibility = ProgressBar.GONE
                     spinner.isEnabled = true
+
+                    val viewDashboardBtn = findViewById<Button>(R.id.btnViewDashboard)
+
+                    if (viewDashboardBtn != null) {
+                        viewDashboardBtn.visibility = View.VISIBLE
+                        viewDashboardBtn.setOnClickListener {
+                            val intent = Intent(this@MainActivity, DashboardActivity::class.java)
+                            startActivity(intent)
+                        }
+                    }
+
                 }
             }.start()
         }

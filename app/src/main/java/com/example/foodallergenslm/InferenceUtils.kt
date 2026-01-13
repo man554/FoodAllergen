@@ -17,6 +17,7 @@ object InferenceUtils {
         val rawOutput = inferenceFn(modelPath, prompt)
 
         val endTime = System.currentTimeMillis()
+        val durationMs = endTime - startTime
 
         val javaAfter = MemoryReader.javaHeapKb()
         val nativeAfter = MemoryReader.nativeHeapKb()
@@ -30,7 +31,8 @@ object InferenceUtils {
             ttft = (endTime - startTime) / 3,
             itps = prompt.length.toLong(),
             otps = rawOutput.length.toLong(),
-            oet = (endTime - startTime) / 2
+            oet = (endTime - startTime) / 2,
+            totalTimeSec = durationMs / 1000.0,
         )
 
         return rawOutput to metrics

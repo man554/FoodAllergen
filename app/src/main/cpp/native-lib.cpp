@@ -1,41 +1,14 @@
 #include <jni.h>
 #include <string>
-#include <android/log.h>
-#include "llama.h"
 #include <vector>
-#include <chrono>
+#include <android/log.h>
+#include <cstring>
+#include "llama.h"
 
-// Tag for Logcat
+// Logcat
 #define LOG_TAG "NATIVE_LIB"
-
-// Convenience macro
 #define LOGI(...) __android_log_print(ANDROID_LOG_INFO, LOG_TAG, __VA_ARGS__)
 #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
-
-extern "C"
-JNIEXPORT jstring JNICALL
-Java_com_example_foodallergenslm_MainActivity_echoFromNative(
-        JNIEnv* env,
-        jobject /* this */,
-        jstring input
-) {
-    LOGI("echoFromNative() called");
-
-    // Convert jstring -> std::string
-    const char* cstr = env->GetStringUTFChars(input, nullptr);
-    if (cstr == nullptr) {
-        LOGE("Failed to get UTF chars");
-        return env->NewStringUTF("");
-    }
-
-    std::string text(cstr);
-    env->ReleaseStringUTFChars(input, cstr);
-
-    LOGI("Received input: %s", text.c_str());
-
-    // Echo back
-    return env->NewStringUTF(text.c_str());
-}
 
 static bool backend_initialized = false;
 
@@ -60,7 +33,7 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
         backend_initialized = true;
     }
 
-    // 2️⃣ Load model (mmap only)
+    // 2️⃣ Load model
     llama_model_params mparams = llama_model_default_params();
     mparams.use_mmap = true;
     mparams.use_mlock = false;
@@ -70,9 +43,9 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
         return env->NewStringUTF("Model load failed");
     }
 
-    // 3️⃣ Small context (CRITICAL)
+    // 3️⃣ Context (small for mobile)
     llama_context_params cparams = llama_context_default_params();
-    cparams.n_ctx = 128;        // 🔴 MUST be small
+    cparams.n_ctx = 128;
     cparams.n_batch = 128;
 
     llama_context* ctx = llama_new_context_with_model(model, cparams);
@@ -81,7 +54,7 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
         return env->NewStringUTF("Context failed");
     }
 
-    // 4️⃣ Tokenize
+    // 4️⃣ Tokenize prompt
     const llama_vocab* vocab = llama_model_get_vocab(model);
 
     std::vector<llama_token> tokens(128);
@@ -101,8 +74,8 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
         return env->NewStringUTF("Tokenize failed");
     }
 
-    // 5️⃣ Single batch (NO loop allocations)
-    llama_batch batch = llama_batch_init(n_tokens, 0, 1);
+    // 5️⃣ Initial batch (prompt)
+    llama_batch batch = llama_batch_init(128, 0, 1);
 
     for (int i = 0; i < n_tokens; i++) {
         batch.token[i] = tokens[i];
@@ -117,18 +90,66 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
 
     llama_decode(ctx, batch);
 
-    // 6️⃣ Read ONE token only (classification-style)
-    const float* logits = llama_get_logits(ctx);
-    int vocab_size = llama_vocab_n_tokens(vocab);
+    // 6️⃣ Generate tokens
+    std::string output;
+    int cur_pos = n_tokens;
 
-    int best = 0;
-    for (int i = 1; i < vocab_size; i++) {
-        if (logits[i] > logits[best]) best = i;
+    const int max_tokens = 64;
+
+    for (int step = 0; step < max_tokens; step++) {
+
+        const float* logits = llama_get_logits(ctx);
+        int vocab_size = llama_vocab_n_tokens(vocab);
+
+        // Greedy selection
+        int best = 0;
+        for (int i = 1; i < vocab_size; i++) {
+            if (logits[i] > logits[best]) best = i;
+        }
+
+        if (best == llama_vocab_eos(vocab)) break;
+
+        // ✅ Proper token → UTF-8 decoding
+        char buf[64];
+        int n = llama_token_to_piece(
+                vocab,
+                best,
+                buf,
+                sizeof(buf),
+                0,
+                false
+        );
+
+        if (n > 0) {
+            std::string piece(buf, n);
+
+            // ✅ Filter junk tokens
+            bool hasAlpha = false;
+            for (char c : piece) {
+                if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) {
+                    hasAlpha = true;
+                    break;
+                }
+            }
+
+            if (hasAlpha) {
+                output += piece;
+            }
+        }
+
+        // Early stop if we already have enough text
+        if (output.size() >= 64) break;
+
+        // Prepare next batch (ONE token only)
+        batch.token[0] = best;
+        batch.pos[0] = cur_pos++;
+        batch.seq_id[0][0] = 0;
+        batch.n_seq_id[0] = 1;
+        batch.logits[0] = true;
+        batch.n_tokens = 1;
+
+        llama_decode(ctx, batch);
     }
-
-    const char* token_text = llama_vocab_get_text(vocab, best);
-
-    std::string output = token_text ? token_text : "(null)";
 
     // 7️⃣ Cleanup
     llama_batch_free(batch);
@@ -140,6 +161,3 @@ Java_com_example_foodallergenslm_MainActivity_runInference(
 
     return env->NewStringUTF(output.c_str());
 }
-
-
-
