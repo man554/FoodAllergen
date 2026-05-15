@@ -36,12 +36,32 @@
 
     </LinearLayout>
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
         <Button
             android:id="@+id/btnViewDashboard"
             android:text="View Dashboard"
-            android:visibility="gone"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnViewHistory"
+            android:text="View History"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnRunBenchmark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run Full Benchmark" />
 
     <Spinner
         android:id="@+id/spinnerModel"

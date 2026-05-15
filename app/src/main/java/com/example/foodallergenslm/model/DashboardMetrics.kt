@@ -1,9 +1,11 @@
 package com.example.foodallergenslm.model
 
+import com.example.foodallergenslm.metrics.PerformanceMetrics
 import java.io.Serializable
 
 data class DashboardMetrics(
     val modelName: String,
+    val totalSamples: Int,
     val datasetIndex: Int,
     val performance: PerformanceMetrics,
 

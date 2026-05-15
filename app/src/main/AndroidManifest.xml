@@ -30,6 +30,11 @@
         <activity
             android:name=".ui.DashboardActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".ui.PredictionHistoryActivity"
+            android:exported="false" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.provider"

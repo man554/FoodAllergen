@@ -1,6 +1,6 @@
 package com.example.foodallergenslm.model
 
-import com.example.foodallergenslm.InferenceMetrics
+import com.example.foodallergenslm.metrics.InferenceMetrics
 import java.io.Serializable
 
 data class PredictionResult(

@@ -1,13 +1,13 @@
 package com.example.foodallergenslm.ui
-import com.example.foodallergenslm.model.PredictionResult
 
 import android.content.Context
 import android.graphics.Color
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.example.foodallergenslm.InferenceMetrics
 import com.example.foodallergenslm.R
+import com.example.foodallergenslm.metrics.InferenceMetrics
 import com.example.foodallergenslm.model.FoodItem
+import com.example.foodallergenslm.model.PredictionResult
 
 object CardRenderer {
     fun summaryCard(
@@ -30,8 +30,7 @@ object CardRenderer {
             addView(
                 content(
                     context,
-                    "Mapped: ${result.mapped
-                    }"
+                    "Mapped: ${result.mapped}"
                 )
             )
 
@@ -41,9 +40,7 @@ object CardRenderer {
                     "Predicted: ${
                         result.predicted
                             .map {
-                                it.trim()
-                                    .lowercase()
-                                    .removePrefix("g")
+                                it.trim().lowercase().removePrefix("g")
                             }
                             .ifEmpty { listOf("none") }
                             .joinToString(", ")
@@ -52,7 +49,6 @@ object CardRenderer {
             )
         }
     }
-
 
     private fun title(context: Context, text: String) =
         TextView(context).apply {
@@ -96,25 +92,22 @@ object CardRenderer {
             addView(content(context, "Predicted: ${
                 predicted
                     .map {
-                        it.trim()
-                            .lowercase()
-                            .removePrefix("g")
+                        it.trim().lowercase().removePrefix("g")
                     }
                     .ifEmpty { listOf("none") }
                     .joinToString(", ")
             }"))
 
-            addView(title(context, "Inference Metrics"))
-
+            addView(title(context, "Metrics"))
             addView(content(context, "Latency: ${metrics.latencyMs} ms"))
+            addView(content(context, "Total Time: ${"%.2f".format(metrics.totalTimeSec)} sec"))
             addView(content(context, "Time to First Token (TTFT): ${metrics.ttft} ms"))
-            addView(content(context, "Input Tokens/sec (ITPS): ${metrics.itps}"))
-            addView(content(context, "Output Tokens/sec (OTPS): ${metrics.otps}"))
-            addView(content(context, "Evaluation Time: ${metrics.oet} ms"))
+            addView(content(context, "Input Throughput (ITPS): ${metrics.itps} tokens/s"))
+            addView(content(context, "Output Throughput (OTPS): ${metrics.otps} tokens/s"))
+            addView(content(context, "Output Evaluation Time (OET): ${metrics.oet} ms"))
             addView(content(context, "Java Heap Δ: ${metrics.javaHeapKb} KB"))
             addView(content(context, "Native Heap Δ: ${metrics.nativeHeapKb} KB"))
             addView(content(context, "Total PSS Δ: ${metrics.totalPssKb} KB"))
-
         }
     }
 }

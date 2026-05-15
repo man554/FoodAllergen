@@ -6,7 +6,6 @@ import android.graphics.Color
 import android.os.Bundle
 import android.util.Log
 import android.widget.*
-import android.os.Debug
 import android.app.ActivityManager
 import android.content.Context
 import androidx.appcompat.app.AppCompatActivity
@@ -17,6 +16,8 @@ import com.example.foodallergenslm.util.*
 import com.example.foodallergenslm.metrics.*
 import com.example.foodallergenslm.export.*
 import android.view.View
+import com.example.foodallergenslm.ui.DashboardActivity
+import com.example.foodallergenslm.ui.PredictionHistoryActivity
 
 class MainActivity : AppCompatActivity() {
     private val allowedAllergens = setOf(
@@ -53,6 +54,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         val predictButton = findViewById<Button>(R.id.btnPredict)
+        val benchmarkButton = findViewById<Button>(R.id.btnRunBenchmark)
         val spinner = findViewById<Spinner>(R.id.spinnerDataset)
         val resultContainer = findViewById<LinearLayout>(R.id.resultContainer)
         val progressBar = findViewById<ProgressBar>(R.id.progressBar)
@@ -97,250 +99,136 @@ class MainActivity : AppCompatActivity() {
                 override fun onNothingSelected(parent: AdapterView<*>) {}
             }
 
+        findViewById<Button>(R.id.btnViewDashboard).setOnClickListener {
+            startActivity(Intent(this, DashboardActivity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnViewHistory).setOnClickListener {
+            startActivity(Intent(this, PredictionHistoryActivity::class.java))
+        }
+
 
         predictButton.setOnClickListener {
-            resultContainer.removeAllViews()
-            resultContainer.addView(loadingText("Loading dataset prediction..."))
-
-            predictButton.isEnabled = false
-            progressBar.visibility = ProgressBar.VISIBLE
-            spinner.isEnabled = false
-
-
-            Thread {
-                var firstItem = true
-                var success = true
-                val aggregator = ConfusionAggregator()
-                val safetyMetrics = SafetyMetrics()
-                val performanceAggregator = PerformanceAggregator()
-                var exactMatches = 0
-                var totalSamples = 0
-
-
-                val modelPath = ModelUtils.copyModelFromAssets(
-                    context = this,
-                    assetFileName = selectedModel.assetFileName
-                )
-
-                for (food in datasets[selectedDatasetIndex]) {
-                    try {
-
-                        val prompt = PromptBuilder.build(food.ingredients)
-                        val am = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-
-                        val (raw, metrics) =
-                            InferenceUtils.runInferenceWithMetrics(
-                                modelPath,
-                                prompt,
-                                ::runInference
-                            )
-
-                        Log.d("RAW_MODEL_LEN", raw.length.toString())
-                        Log.d("RAW_MODEL_OUTPUT", raw)
-
-
-                        val performanceMetrics = PerformanceMetrics(
-                            latencyMs = metrics.latencyMs,
-                            ttftMs = metrics.ttft,
-                            totalTimeMs = metrics.latencyMs,
-                            outputEvalTimeMs = metrics.oet,
-                            inputTokensPerSec = metrics.itps.toDouble(),
-                            outputTokensPerSec = metrics.otps.toDouble(),
-                            javaHeapKb = MemoryReader.javaHeapKb(),
-                            nativeHeapKb = MemoryReader.nativeHeapKb(),
-                            totalPssKb = MemoryReader.totalPssKb()
-                        )
-                        performanceAggregator.add(performanceMetrics)
-
-                        val predictedAllergens = AllergenMapper.mapFromModelOutput(
-                            rawOutput = raw,
-                            allowedAllergens = allowedAllergens
-                        ).ifEmpty { listOf("none") }
-
-                        val groundTruth = food.mappedAllergens
-                            .split(",")
-                            .map { it.trim().lowercase() }
-                            .filter { it.isNotEmpty() && it != "none" }
-                            .toSet()
-                        val predictedSet = predictedAllergens
-                            .filter { it != "none" }
-                            .toSet()
-
-                        totalSamples++
-
-                        if (groundTruth == predictedSet) {
-                            exactMatches++
-                        }
-
-                        val confusion = ConfusionCounter.count(
-                            groundTruth = groundTruth,
-                            predicted = predictedSet,
-                            allAllergens = allowedAllergens
-                        )
-                        aggregator.add(confusion)
-
-                        safetyMetrics.evaluate(
-                            groundTruth = groundTruth,
-                            predicted = predictedSet
-                        )
-
-                        PredictionCsvWriter.append(
-                            context = this,
-                            modelName = selectedModel.displayName,
-                            food = food,
-                            predicted = predictedAllergens
-                        )
-
-                        FirebaseUploader.upload(food,predictedAllergens, metrics)
-
-                        runOnUiThread {
-                            if (firstItem) {
-                                resultContainer.removeAllViews()
-                                firstItem = false
-                            }
-                            val result = PredictionResult(
-                                id = food.id,
-                                name = food.name,
-                                ingredients = food.ingredients,
-                                link = food.link,
-                                mapped = food.mappedAllergens,
-                                predicted = predictedAllergens,
-                                metrics = metrics
-                            )
-                            resultContainer.addView(
-                                CardRenderer.summaryCard(this, result) {
-
-                                    val intent = Intent(this, DetailActivity::class.java)
-                                    intent.putExtra("result", result)
-                                    startActivity(intent)
-                                }
-                            )
-                        }
-
-                        } catch (e: Exception) {
-                        success = false
-                        e.printStackTrace()
-
-                        runOnUiThread {
-                            Toast.makeText(
-                                this,
-                                "Error: ${e.message ?: "Unknown error"}",
-                                Toast.LENGTH_LONG
-                            ).show()
-                        }
-                    }
-
-                }
-
-                runOnUiThread {
-                    val hallucinationRate = safetyMetrics.hallucinationRate()
-                    val overPredictionRate = safetyMetrics.overPredictionRate()
-                    val abstentionAccuracy = safetyMetrics.abstentionAccuracy()
-
-                    val precision = MetricsCalculator.precision(
-                        tp = aggregator.tp,
-                        fp = aggregator.fp
-                    )
-
-                    val recall = MetricsCalculator.recall(
-                        tp = aggregator.tp,
-                        fn = aggregator.fn
-                    )
-
-                    val f1 = MetricsCalculator.f1(
-                        tp = aggregator.tp,
-                        fp = aggregator.fp,
-                        fn = aggregator.fn
-                    )
-
-                    val fnr = MetricsCalculator.falseNegativeRate(
-                        tp = aggregator.tp,
-                        fn = aggregator.fn
-                    )
-
-                    val emr = MetricsCalculator.exactMatchRatio(
-                        exactMatches = exactMatches,
-                        totalSamples = totalSamples
-                    )
-
-                    val hammingLoss = MetricsCalculator.hammingLoss(
-                        fp = aggregator.fp,
-                        fn = aggregator.fn,
-                        samples = datasets[selectedDatasetIndex].size,
-                        labels = allowedAllergens.size
-                    )
-
-                    Toast.makeText(
-                        this,
-                        if (success) "Dataset prediction completed successfully"
-                        else "Dataset prediction completed with errors",
-                        Toast.LENGTH_LONG
-                    ).show()
-
-                    val avgPerformance = performanceAggregator.average()
-                    val dashboardMetrics = DashboardMetrics(
-                        modelName = selectedModel.displayName,
-                        datasetIndex = selectedDatasetIndex + 1,
-                        precision = precision,
-                        recall = recall,
-                        f1 = f1,
-                        emr = emr,
-                        hammingLoss = hammingLoss,
-                        fnr = fnr,
-                        hallucinationRate = hallucinationRate,
-                        overPredictionRate = overPredictionRate,
-                        abstentionAccuracy = abstentionAccuracy,
-                        performance = avgPerformance
-                    )
-
-                    DashboardStore.addOrUpdate(dashboardMetrics)
-                    MetricsCsvWriter.append(
-                        context = this,
-                        modelName = selectedModel.displayName,
-                        datasetIndex = selectedDatasetIndex + 1,
-
-                        // Quality
-                        precision = precision,
-                        recall = recall,
-                        f1 = f1,
-                        emr = emr,
-                        fnr = fnr,
-                        hammingLoss = hammingLoss,
-
-                        // Safety
-                        hallucinationRate = hallucinationRate,
-                        overPredictionRate = overPredictionRate,
-                        abstentionAccuracy = abstentionAccuracy,
-
-                        // Efficiency (DOUBLE)
-                        latencyMs = avgPerformance.latencyMs.toDouble(),
-                        ttftMs = avgPerformance.ttftMs.toDouble(),
-                        totalTimeMs = avgPerformance.totalTimeMs.toDouble(),
-                        outputEvalTimeMs = avgPerformance.outputEvalTimeMs.toDouble(),
-                        inputTokensPerSec = avgPerformance.inputTokensPerSec,
-                        outputTokensPerSec = avgPerformance.outputTokensPerSec,
-                        javaHeapKb = avgPerformance.javaHeapKb
-                    )
-
-
-
-                    predictButton.isEnabled = true
-                    progressBar.visibility = ProgressBar.GONE
-                    spinner.isEnabled = true
-
-                    val viewDashboardBtn = findViewById<Button>(R.id.btnViewDashboard)
-
-                    if (viewDashboardBtn != null) {
-                        viewDashboardBtn.visibility = View.VISIBLE
-                        viewDashboardBtn.setOnClickListener {
-                            val intent = Intent(this@MainActivity, DashboardActivity::class.java)
-                            startActivity(intent)
-                        }
-                    }
-
-                }
-            }.start()
+            runPredictions(datasets[selectedDatasetIndex], selectedDatasetIndex)
         }
+
+        benchmarkButton.setOnClickListener {
+            val allSamples = datasets.flatten()
+            runPredictions(allSamples, -1) // Use -1 to indicate a full benchmark
+        }
+    }
+
+    private fun runPredictions(samples: List<FoodItem>, datasetIndex: Int) {
+        val resultContainer = findViewById<LinearLayout>(R.id.resultContainer)
+        val progressBar = findViewById<ProgressBar>(R.id.progressBar)
+        val predictButton = findViewById<Button>(R.id.btnPredict)
+        val benchmarkButton = findViewById<Button>(R.id.btnRunBenchmark)
+        val spinner = findViewById<Spinner>(R.id.spinnerDataset)
+        val modelSpinner = findViewById<Spinner>(R.id.spinnerModel)
+
+        resultContainer.removeAllViews()
+        resultContainer.addView(loadingText("Running predictions..."))
+
+        predictButton.isEnabled = false
+        benchmarkButton.isEnabled = false
+        progressBar.visibility = ProgressBar.VISIBLE
+        spinner.isEnabled = false
+        modelSpinner.isEnabled = false
+
+        Thread {
+            var firstItem = true
+            var success = true
+            var successCount = 0
+
+            val modelPath = ModelUtils.copyModelFromAssets(
+                context = this,
+                assetFileName = selectedModel.assetFileName
+            )
+
+            samples.forEachIndexed { index, food ->
+                try {
+                    val currentDatasetIndex = if (datasetIndex == -1) index / 10 else datasetIndex
+
+                    val prompt = food.ingredients
+                    val groundTruth = food.mappedAllergens
+                        .split(",")
+                        .map { it.trim().lowercase() }
+                        .filter { it.isNotEmpty() && it != "none" }
+                        .toSet()
+
+                    val (raw, metrics) =
+                        InferenceUtils.runInferenceWithMetrics(
+                            this,
+                            modelPath,
+                            prompt,
+                            groundTruth,
+                            allowedAllergens,
+                            currentDatasetIndex,
+                            ::runInference
+                        )
+
+                    val predictedAllergens = AllergenMapper.mapFromModelOutput(
+                        rawOutput = raw,
+                        allowedAllergens = allowedAllergens
+                    ).ifEmpty { listOf("none") }
+
+                    FirebaseUploader.upload(
+                        selectedModel.displayName,
+                        currentDatasetIndex,
+                        food,
+                        predictedAllergens,
+                        metrics
+                    )
+
+                    successCount++
+
+                    runOnUiThread {
+                        if (firstItem) {
+                            resultContainer.removeAllViews()
+                            firstItem = false
+                        }
+                        val result = PredictionResult(
+                            id = food.id,
+                            name = food.name,
+                            ingredients = food.ingredients,
+                            link = food.link,
+                            mapped = food.mappedAllergens,
+                            predicted = predictedAllergens,
+                            metrics = metrics
+                        )
+                        resultContainer.addView(
+                            CardRenderer.summaryCard(this, result) {
+
+                                val intent = Intent(this, DetailActivity::class.java)
+                                intent.putExtra("result", result)
+                                startActivity(intent)
+                            }
+                        )
+                    }
+
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                    runOnUiThread {
+                        Toast.makeText(
+                            this,
+                            "Error on item ${food.id}: ${e.message ?: "Unknown"}",
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                }
+            }
+
+            runOnUiThread {
+                val message = "Benchmark complete. Processed $successCount / ${samples.size} samples."
+                Toast.makeText(this, message, Toast.LENGTH_LONG).show()
+
+                predictButton.isEnabled = true
+                benchmarkButton.isEnabled = true
+                progressBar.visibility = ProgressBar.GONE
+                spinner.isEnabled = true
+                modelSpinner.isEnabled = true
+            }
+        }.start()
     }
 
     private fun loadingText(text: String) =
